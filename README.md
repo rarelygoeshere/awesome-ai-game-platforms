@@ -1,4 +1,4 @@
-# Awesome Vibe Gaming Platforms [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
+# Awesome Vibe Gaming Platforms [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
 > A curated directory of **prompt-to-game studios, MCP-first hosting arcades, discovery portals, and game jams** powering the vibe-coded & AI-native gaming ecosystem.
 
