@@ -1,89 +1,77 @@
-# Awesome Vibe Gaming Platforms [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+# Awesome AI Game Platforms [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
-> A curated directory of **prompt-to-game studios, MCP-first hosting arcades, discovery portals, and game jams** powering the vibe-coded & AI-native gaming ecosystem.
+A simple list of platforms to **make, host, and find** AI-built games.
 
-Unlike lists of individual games, this directory maps the **infrastructure layer**—where to generate games from natural language, where coding agents (Claude Code, Cursor, Codex, ChatGPT, Gemini) can publish directly via MCP/CLI, and where creators submit games for traffic, jams, and payouts.
+- **Agents & scripts:** Read [`llms.txt`](llms.txt) or [`platforms.json`](platforms.json).
+- **Want to add a site?** Open an [issue](.github/ISSUE_TEMPLATE/submit-platform.yml) or a pull request.
 
 ## Contents
 
-- [Prompt-to-Game Studios & Social Arcades](#prompt-to-game-studios--social-arcades)
-- [Agent-Native Hosting Portals & MCP Ecosystems](#agent-native-hosting-portals--mcp-ecosystems)
-- [Discovery Directories, Toplists & Jam Hubs](#discovery-directories-toplists--jam-hubs)
-- [Partial / General Platforms with Vibe-Game Sections](#partial--general-platforms-with-vibe-game-sections)
-- [Contributing](#contributing)
+- [Make Games (AI Studios)](#make-games-ai-studios)
+- [Host Games (MCP & Portals)](#host-games-mcp--portals)
+- [Find Games (Directories & Jams)](#find-games-directories--jams)
+- [General Platforms (With Game Sections)](#general-platforms-with-game-sections)
 
 ---
 
-## Prompt-to-Game Studios & Social Arcades
+## Make Games (AI Studios)
 
-All-in-one platforms where users generate, remix, and publish playable 2D/3D games directly from natural language prompts.
+Websites where you type a prompt to make, remix, and play games.
 
-| Platform | Tech / Output | Key Features & Monetization |
-| :--- | :--- | :--- |
-| **[Astrocade](https://www.astrocade.com/)** | In-house AI ("Astra") / Mobile & Web | One-tap game remixing, AI-generated custom edit modes per game, physics sandboxes, play-based creator payouts. |
-| **[Remix](https://remix.gg/)** | Prompt Studio + External Agents / Web, iOS, Android | Instant remixing, desktop studio with voice/video chat, 170K+ live games, creator cash rewards ($204K+ paid). |
-| **[Rosebud AI](https://rosebud.ai/play)** | Phaser, Three.js, glTF / Web & Steam export | YC-backed studio ("Rosie"), weekly free credits, playable directly inside X posts, code download & Steam export on Pro, external agent publishing. |
-| **[Tesana](https://tesana.com/play)** | TypeScript (Three.js 3D / Phaser 2D) | Multiplayer room codes, Top 10 weekly charts, code/desktop exports and 70/30 marketplace sales on paid plans, iOS/Android player apps. |
-| **[Seele AI](https://www.seeles.ai/)** | 2D/3D (Three.js & Unity export) | Text-to-game generation, one-click remixing, large community showcase, direct in-platform game store. |
-| **[Whimcade](https://whimcade.com/)** | HTML5 / Blender & AI-rigged 3D | One-paragraph "wish" prompts build playable games; tiered art pipelines, multiplayer lobbies, gem economy, recurring Build-Off jams. |
-| **[Crayon AI](https://usecrayon.ai/)** | Multi-agent Studio + Crayon Arcade | Specialist agents for art, levels, mechanics, and **automated QA playtesting**; 1-click arcade publish or Steam/mobile export. |
-| **[Chatforce](https://chatforce.com/)** | 2D/3D Web + Android (*Games to Swipe*) | Text + reference-image concept art style lock, custom Level Editor, link multiplayer, built-in IAPs. |
-| **[CodeWisp](https://codewisp.ai/)** | Web / Visual Block Editor + AI Chat | YC-backed prompt-to-game builder, live collaborative editing, multiplayer arcade, creator marketplace. |
-| **[PlayMix](https://playmix.ai/)** | 2D/3D Web | Multimodal prompt-to-game builder paired with integrated Art AI and Animate AI sprite-sheet generation. |
-| **[Cinevva](https://app.cinevva.com/)** | 2D/3D Browser + Desktop Asset Studio | Sentence-to-game arcade, game remixing, companion desktop 3D rigging/texture studio, hosts Cinevva Vibe Jam. |
-| **[Verse8](https://verse8.io/)** | Agent 8 + MCP (`VARCO Sound`) | AI game studio & ecosystem by Planetarium Labs; co-hosts branded IP jams (e.g., *MapleStory Vibe Camp*, YGG/NC AI events). |
+- **[Astrocade](https://www.astrocade.com/)** — Make, remix, and play mobile and web games. Pays creators.
+- **[Remix](https://remix.gg/)** — Make and remix web and mobile games. Pays creators.
+- **[Rosebud AI](https://rosebud.ai/play)** — Make 2D and 3D web games. Exports to Steam.
+- **[Tesana](https://tesana.com/play)** — Make TypeScript 2D and 3D games. Has a game store.
+- **[Seele AI](https://www.seeles.ai/)** — Make 2D and 3D games. Exports to Unity.
+- **[Whimcade](https://whimcade.com/)** — Make 2D and 3D browser games from one paragraph.
+- **[Crayon AI](https://usecrayon.ai/)** — Make games with AI testing. Exports to Steam and mobile.
+- **[Chatforce](https://chatforce.com/)** — Make 2D and 3D games from text and images.
+- **[CodeWisp](https://codewisp.ai/)** — Make games with AI chat and visual code blocks.
+- **[PlayMix](https://playmix.ai/)** — Make web games and animated game sprites.
+- **[Cinevva](https://app.cinevva.com/)** — Make 2D and 3D web games. Includes a desktop 3D tool.
+- **[Verse8](https://verse8.io/)** — Make AI games and join branded game jams.
 
 ---
 
-## Agent-Native Hosting Portals & MCP Ecosystems
+## Host Games (MCP & Portals)
 
-Platforms built for developers using external AI coding agents (**Claude Code, Codex, Cursor, ChatGPT, Gemini**) to host, test, and monetize browser games via **MCP servers, CLI plugins, or SDKs**.
+Platforms where coding agents (Claude Code, Cursor, Codex) publish games directly.
 
-| Platform | Agent Workflow / Endpoint | Key Features & SDKs |
-| :--- | :--- | :--- |
-| **[AIGameShare](https://www.aigameshare.com/)** | Hosted MCP (`aigameshare.com/mcp`), REST API, Zip upload | Sandboxed `window.AIGameShare` SDK (saves, leaderboards, multiplayer rooms), tips/IAP store (10% + $0.30 fee), monthly playtime creator fund, iPhone app, `llms-full.txt`. |
-| **[PlayDrop](https://www.playdrop.ai/)** | Hosted MCP (`mcp.playdrop.ai/mcp`) & Open-Source Plugins | Zero-cost persistent URLs updated in-place by agents; social modes (*Live party*, *Turns*, *Challenge*), quests, mobile app, tip/IAP revenue share. |
-| **[Oryn](https://oryn.dev/)** | Hosted MCP (`oryn.dev/api/mcp`) + In-Browser Studio | Builds TypeScript/Babylon.js games in-browser or via Claude Code/Cursor/Codex; community remixing and MIT-licensed GitHub exports. |
-| **[Summer Engine](https://www.summerengine.com/)** | Open-Source MCP + CLI + Desktop Engine | Compatible with Claude Code, Codex, Cursor & Hermes; 239K+ free assets, managed multiplayer matchmaking, exports to *Summer Games*, Steam, itch.io & mobile. |
-| **[VibeGaming](https://vibegaming.top/)** | Human-reviewed plain HTML/JS submissions | Built-in P2P multiplayer API, voice chat, spectating, mobile touch overlays, multilingual UI (EN/VI/ZH). |
+- **[AIGameShare](https://www.aigameshare.com/)** — Host HTML5 games via MCP (`aigameshare.com/mcp`). Pays creators.
+- **[PlayDrop](https://www.playdrop.ai/)** — Host HTML5 games via MCP (`mcp.playdrop.ai/mcp`). Supports multiplayer.
+- **[Oryn](https://oryn.dev/)** — Build and host Babylon.js games via MCP (`oryn.dev/api/mcp`).
+- **[Summer Engine](https://www.summerengine.com/)** — Open-source AI game engine with MCP and CLI tools.
+- **[VibeGaming](https://vibegaming.top/)** — Host plain HTML and JS games with P2P multiplayer.
 
 ---
 
-## Discovery Directories, Toplists & Jam Hubs
+## Find Games (Directories & Jams)
 
-Curated catalogs, rankings, and recurring game jams that track AI tool provenance and drive traffic to vibe-coded browser games.
+Sites that list, rank, or host jams for AI-built browser games.
 
-| Platform | Model / Format | Standout Features |
-| :--- | :--- | :--- |
-| **[Cursor Vibe Jam](https://vibejam.com/)** | Flagship Jam Hub (`vibejam.com/mcp`) | Annual flagship event (formerly `jam.pieter.com`); 90%+ AI-coded rule, $50K+ prizes, 945+ entries, Three.js cross-game **Portal Webring**. |
-| **[Vibecode.game](https://vibecode.game/vibe-coded-games)** | Discovery Directory & Jam Hub | Operated by Yield Guild Games (YGG); filters by AI tool, engine, genre & jam; hosts cash-prize jams (e.g., *VibeBlitz x Minds by Animoca Brands*). |
-| **[VibeGamer](https://vibegamer.io/)** | Aggregator & Live Leaderboard | 2,150+ games indexed across 16+ UI languages; live concurrent player charts, model collections (*Claude Fable 5.2*, *GPT-6.3 Astra*), sponsored creator Boosts. |
-| **[Vibe1Up](https://vibe1up.com/)** | Curated Directory & Remix Learning Hub | 1,160+ games; daily automated link-checker + Wayback Machine archiving; original **"Starter recipes"** and *Prompt Slot Machine* for remixing mechanics. |
-| **[ThreeJS.cc](https://threejs.cc/en/)** | Curated 3D/WebGL Discovery Gallery | ~970+ zero-install 3D browser works with dedicated AI topic hubs (*Claude Fable 5.2*, *GPT-6.3 Astra*) and open-source repo links for agent inspiration. |
-| **[VibeTopList](https://vibetoplist.com/)** | Ranked Community Toplist | 730+ games across Browser/Mobile/PC; monthly vote resets, API vote-reward callbacks, and explicit build tags (*Vibe Coded*, *AI-Assisted*, *Agentic AI*). |
-| **[AI Built Games](https://aibuiltgames.com/)** | Playable Directory & API | 260+ games across 17 genres; exposes `llms.txt`, MCP, and a Games API; community upvoting and featured slots. |
-| **[Zadely](https://zadely.com/)** | Editorial Directory + MCP Server | Hand-checked catalog of 130+ AI-coded browser games with engine/tool attribution, WebGPU tags, and Vibe Jam winner tracking. |
-| **[VibeGames.io](https://vibegames.io/)** | Pure-Play Game Directory | Clean category catalog spanning Simulators, Open World, FPS, Space Shooters, Puzzle, and 3D Runners. |
+- **[Cursor Vibe Jam](https://vibejam.com/)** — Annual AI game jam with cash prizes (`vibejam.com/mcp`).
+- **[Vibecode.game](https://vibecode.game/vibe-coded-games)** — AI game directory and cash-prize jams.
+- **[VibeGamer](https://vibegamer.io/)** — Large AI game directory with live player charts.
+- **[Vibe1Up](https://vibe1up.com/)** — AI game list with daily link checks and prompt recipes.
+- **[ThreeJS.cc](https://threejs.cc/en/)** — 3D WebGL gallery with Claude and GPT game sections.
+- **[VibeTopList](https://vibetoplist.com/)** — Ranked list of AI games for web, mobile, and PC.
+- **[AI Built Games](https://aibuiltgames.com/)** — Playable AI game directory with API and MCP support.
+- **[Zadely](https://zadely.com/)** — Hand-checked AI browser game list with MCP support.
+- **[VibeGames.io](https://vibegames.io/)** — Simple category list of AI browser games.
 
 ---
 
-## Partial / General Platforms with Vibe-Game Sections
+## General Platforms (With Game Sections)
 
-Mainstream indie portals, general vibe-coding sandboxes, and full-stack AI builders that host notable vibe-coded game tags or showcases alongside broader content.
+Broad AI builders or indie stores that include a small AI game section.
 
-- **[Foundplay](https://foundplay.io/)** — 5,100+ free indie & AI-made browser games with dedicated *AI games*, *Claude Fable*, and *Vibe Jam 2026* collections (`foundplay.io/mcp`).
-- **[Websim](https://websim.com/)** — General prompt-to-web playground ("games, episodes, and memes") with heavy social remixing and multiplayer game feeds.
-- **[BuiltByVibe](https://builtbyvibe.dev/)** — General directory of vibe-coded apps and SaaS featuring a dedicated **Games** filter and MCP server.
-- **[itch.io (`vibe-coding` tag)](https://itch.io/games/tag-vibe-coding)** — Mainstream indie marketplace hosting `vibe-coding` / `vibe-coded` tags and community AI game jams.
-- **[Poki.ai](https://poki.ai/)** — Experimental AI-modding spin-off of mainstream web portal Poki ("a new mod of a Poki game every day").
-- **[Bolt.new](https://bolt.new/)** — Full-stack browser AI builder with a *Games and entertainment* gallery and major Vibe Jam sponsorship.
-- **[Lovable](https://lovable.dev/)** — General AI web app builder hosting game hackathons and browser game templates.
-- **[Replit](https://replit.com/)** — Cloud IDE/Agent with a built-in *3D Game* prompt starter and game-builder workflows.
-- **[Claude Artifacts](https://claude.ai/artifacts)** — Public gallery of shareable single-file React/HTML5 mini-games and simulations.
-- **[v0](https://v0.dev/)** — Vercel's frontend AI generator featuring an *apps and games* template section.
-
----
-
-## Contributing
-
-Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTING.md) or submit a platform using the [Add a Platform issue form](.github/ISSUE_TEMPLATE/submit-platform.yml).
+- **[Foundplay](https://foundplay.io/)** — Browser game list with AI game collections (`foundplay.io/mcp`).
+- **[Websim](https://websim.com/)** — Make and remix web games, apps, and memes.
+- **[BuiltByVibe](https://builtbyvibe.dev/)** — AI app directory with a Games filter.
+- **[itch.io](https://itch.io/games/tag-vibe-coding)** — Indie game store with a `vibe-coding` tag.
+- **[Poki.ai](https://poki.ai/)** — Daily AI mods of Poki web games.
+- **[Bolt.new](https://bolt.new/)** — AI app builder with a Games gallery.
+- **[Lovable](https://lovable.dev/)** — AI web app builder that hosts game jams.
+- **[Replit](https://replit.com/)** — Cloud code editor with a 3D game starter.
+- **[Claude Artifacts](https://claude.ai/artifacts)** — Shareable React and HTML5 mini-games from Claude.
+- **[v0](https://v0.dev/)** — AI UI builder with game templates.
