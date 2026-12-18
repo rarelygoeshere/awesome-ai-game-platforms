@@ -1,0 +1,12 @@
+awesome-vibe-gaming-platforms/
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   │   └── submit-platform.yml
+│   ├── PULL_REQUEST_TEMPLATE.md
+│   └── workflows/
+│       └── link-check.yml
+├── CONTRIBUTING.md
+├── LICENSE                 # CC0-1.0
+├── README.md               # Main human-readable directory
+├── llms.txt                # Agent-readable summary for AI tools
+└── platforms.json          # Machine-readable catalog for devs/MCPs
