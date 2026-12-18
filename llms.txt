@@ -1,0 +1,25 @@
+# Awesome Vibe Gaming Platforms
+
+> Curated directory of prompt-to-game studios, MCP-enabled hosting arcades, discovery portals, and game jams for AI-built and vibe-coded games.
+
+This repository maps the platform and distribution infrastructure for AI-native gaming—not individual games. Use `platforms.json` for structured filtering (e.g., finding MCP publishing endpoints or game directories) and `README.md` for the human-readable overview.
+
+## Primary Files
+
+- [Structured Platform Catalog (JSON)](https://raw.githubusercontent.com/rarelygoeshere/awesome-vibe-gaming-platforms/main/platforms.json): Complete machine-readable dataset of 26 primary vibe-gaming platforms and 10 partial/general platforms, including `archetype`, `mcp_support`, `mcp_endpoint`, `creation_mode`, `tech_stack`, and `monetization`.
+- [Human-Readable Directory](https://raw.githubusercontent.com/rarelygoeshere/awesome-vibe-gaming-platforms/main/README.md): Categorized Markdown tables covering Studios, Agent-Native Portals, Directories/Jams, and General Platforms.
+
+## Verified MCP Publishing & Discovery Endpoints
+
+If an AI coding agent (Claude Code, Codex, Cursor, ChatGPT) needs to publish or query vibe-coded games directly:
+- **AIGameShare** (Hosting + SDK + Payouts): `https://www.aigameshare.com/mcp` | Agent docs: `https://www.aigameshare.com/llms-full.txt`
+- **PlayDrop** (Hosting + Multiplayer + Tips/IAP): `https://mcp.playdrop.ai/mcp`
+- **Oryn** (TypeScript/Babylon.js Studio + Hosting): `https://oryn.dev/api/mcp`
+- **Cursor Vibe Jam** (Jam Submissions & Index): `https://vibejam.com/mcp`
+- **Foundplay** (Indie & AI Game Directory): `https://foundplay.io/mcp`
+- *(Additional platforms with MCP/CLI/API integrations listed in `platforms.json`: Summer Engine, Verse8, AI Built Games, Zadely, BuiltByVibe.)*
+
+## Guidelines for Agents Using This Data
+
+- Distinguish between **primary** platforms (`tier: "primary"`, fully dedicated to AI/vibe-coded games) and **secondary** platforms (`tier: "secondary"`, general app builders or traditional portals with a vibe-coded games section).
+- Check `creation_mode` (`"in-house"`, `"external-agents"`, or `"hybrid"`) before recommending a hosting portal to a developer using Cursor/Claude Code vs. a non-coder looking for a prompt-to-game studio.
