@@ -1,19 +1,14 @@
-# Contributing to Awesome Vibe Gaming Platforms
+# Contributing
 
-Thank you for helping maintain the map of the vibe-coded gaming ecosystem!
+Help keep this list clean and up to date.
 
-## Inclusion Criteria
+## Rules
 
-To keep this list high-signal, submissions are split into two tiers:
+- **Platforms only:** Add game studios, hosting portals, directories, or jams. Do not add single games.
+- **Working links only:** The site must be live with no waitlist wall.
+- **Keep it short:** Use 10 words or less. Use plain English. Avoid marketing words like "best" or "revolutionary."
 
-1. **Primary Platforms (Main Sections):** The site's core identity must be creating, hosting, playing, or curating vibe-coded / AI-built games.
-2. **Partial / Secondary Platforms:** General AI app builders or traditional indie portals that maintain a dedicated vibe-coded games tag, filter, or jam.
+## How to Add a Site
 
-**Not accepted:**
-- Individual games (submit those to directories like *Vibe1Up*, *VibeGamer*, *AIGameShare*, or `lappemic/awesome-ai-built-games`).
-- Dead links, waitlist-only landing pages with no working product, or pure SEO spam wrappers.
-
-## How to Submit
-
-- **Non-coders / Founders:** Use the **Submit a Platform** Issue Template (no Git or PR required).
-- **Developers:** Open a Pull Request updating **both** `README.md` and `platforms.json`. Keep descriptions objective, concise (under 25 words), and free of marketing hype ("revolutionary", "world's best", etc.).
+- **Easy way:** Open a [Submit a Platform](.github/ISSUE_TEMPLATE/submit-platform.yml) issue.
+- **Code way:** Open a pull request that updates both `README.md` and `platforms.json`.
