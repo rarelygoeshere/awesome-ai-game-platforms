@@ -1,0 +1,42 @@
+name: Submit a Platform
+description: Suggest a vibe-coded game studio, MCP arcade, directory, or jam hub.
+title: "[Add Platform]: "
+labels: ["new-submission"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Platform Name
+      placeholder: e.g., AIGameShare
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Live URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Archetype / Category
+      options:
+        - Prompt-to-Game Studio & Social Arcade
+        - Agent-Native Hosting Portal / MCP Ecosystem
+        - Discovery Directory, Toplist, or Jam Hub
+        - Partial / General Platform with Vibe-Game Section
+    validations:
+      required: true
+  - type: input
+    id: mcp_url
+    attributes:
+      label: MCP / API / llms.txt URL (if applicable)
+      placeholder: https://example.com/mcp
+  - type: textarea
+    id: summary
+    attributes:
+      label: Tech Stack & Standout Features
+      description: Briefly describe how games are built/submitted, supported engines, and notable traction or monetization.
+    validations:
+      required: true
