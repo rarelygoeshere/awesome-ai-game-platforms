@@ -226,30 +226,17 @@
       "summary": "Human-reviewed portal for plain HTML/JS vibe-coded games featuring built-in P2P multiplayer, voice chat, spectating, and touch controls."
     },
     {
-      "id": "cursor-vibe-jam",
-      "name": "Cursor Vibe Jam",
-      "url": "https://vibejam.com/",
+      "id": "threejs-cc",
+      "name": "ThreeJS.cc",
+      "url": "https://threejs.cc/en/",
       "tier": "primary",
       "archetype": "directory-jam-hub",
-      "creation_mode": "external-agents",
-      "tech_stack": ["HTML5", "Three.js", "WebGL"],
-      "mcp_support": true,
-      "mcp_endpoint": "https://vibejam.com/mcp",
-      "monetization": ["jam-cash-prizes"],
-      "summary": "Flagship annual AI game jam (90%+ AI-coded rule) featuring Three.js cross-game Portal Webrings, cash prizes, and a public MCP server."
-    },
-    {
-      "id": "vibecode-game",
-      "name": "Vibecode.game",
-      "url": "https://vibecode.game/vibe-coded-games",
-      "tier": "primary",
-      "archetype": "directory-jam-hub",
-      "creation_mode": "external-agents",
-      "tech_stack": ["HTML5", "Phaser", "PixiJS", "Three.js", "Godot", "Unity WebGL"],
+      "creation_mode": "hybrid",
+      "tech_stack": ["Three.js", "WebGL", "WebGPU"],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["sponsored-jams"],
-      "summary": "YGG-operated directory and sponsored jam hub filtering AI games by coding tool, engine, genre, and event."
+      "monetization": ["free-showcase"],
+      "summary": "Curated 3D/WebGL showcase (~970+ works) with dedicated AI-model topic hubs (Claude Fable 5.2, GPT-6.3 Astra) and open-source repo links."
     },
     {
       "id": "vibegamer",
@@ -265,30 +252,17 @@
       "summary": "High-volume directory indexing 2,150+ vibe-coded games in 16+ languages with live concurrent player charts and frontier-model collections."
     },
     {
-      "id": "vibe1up",
-      "name": "Vibe1Up",
-      "url": "https://vibe1up.com/",
+      "id": "zadely",
+      "name": "Zadely",
+      "url": "https://zadely.com/",
       "tier": "primary",
       "archetype": "directory-jam-hub",
       "creation_mode": "external-agents",
-      "tech_stack": ["HTML5", "WebGL", "Three.js"],
-      "mcp_support": false,
+      "tech_stack": ["HTML5", "Three.js", "WebGPU", "WASM"],
+      "mcp_support": true,
       "mcp_endpoint": null,
-      "monetization": ["free-editorial"],
-      "summary": "Curated catalog of 1,160+ AI browser games with daily automated link verification, Wayback backups, and remixable 'Starter recipes'."
-    },
-    {
-      "id": "threejs-cc",
-      "name": "ThreeJS.cc",
-      "url": "https://threejs.cc/en/",
-      "tier": "primary",
-      "archetype": "directory-jam-hub",
-      "creation_mode": "hybrid",
-      "tech_stack": ["Three.js", "WebGL", "WebGPU"],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": ["free-showcase"],
-      "summary": "Curated 3D/WebGL showcase (~970+ works) with dedicated AI-model topic hubs (Claude Fable 5.2, GPT-6.3 Astra) and open-source repo links."
+      "monetization": ["free-directory"],
+      "summary": "Hand-checked directory of 130+ AI-coded browser games tracking tool/engine provenance, Vibe Jam winners, and MCP discovery."
     },
     {
       "id": "vibetoplist",
@@ -304,6 +278,32 @@
       "summary": "Ranked toplist of 730+ AI games across web, mobile, and PC with monthly vote resets and Vibe-Coded vs. AI-Assisted tags."
     },
     {
+      "id": "vibe1up",
+      "name": "Vibe1Up",
+      "url": "https://vibe1up.com/",
+      "tier": "primary",
+      "archetype": "directory-jam-hub",
+      "creation_mode": "external-agents",
+      "tech_stack": ["HTML5", "WebGL", "Three.js"],
+      "mcp_support": false,
+      "mcp_endpoint": null,
+      "monetization": ["free-editorial"],
+      "summary": "Curated catalog of 1,160+ AI browser games with daily automated link verification, Wayback backups, and remixable 'Starter recipes'."
+    },
+    {
+      "id": "vibecode-game",
+      "name": "Vibecode.game",
+      "url": "https://vibecode.game/vibe-coded-games",
+      "tier": "primary",
+      "archetype": "directory-jam-hub",
+      "creation_mode": "external-agents",
+      "tech_stack": ["HTML5", "Phaser", "PixiJS", "Three.js", "Godot", "Unity WebGL"],
+      "mcp_support": false,
+      "mcp_endpoint": null,
+      "monetization": ["sponsored-jams"],
+      "summary": "YGG-operated directory and sponsored jam hub filtering AI games by coding tool, engine, genre, and event."
+    },
+    {
       "id": "ai-built-games",
       "name": "AI Built Games",
       "url": "https://aibuiltgames.com/",
@@ -317,19 +317,6 @@
       "summary": "Directory of 260+ free browser games built with Claude, GPT, and Grok featuring upvotes, Games API, MCP, and llms.txt."
     },
     {
-      "id": "zadely",
-      "name": "Zadely",
-      "url": "https://zadely.com/",
-      "tier": "primary",
-      "archetype": "directory-jam-hub",
-      "creation_mode": "external-agents",
-      "tech_stack": ["HTML5", "Three.js", "WebGPU", "WASM"],
-      "mcp_support": true,
-      "mcp_endpoint": null,
-      "monetization": ["free-directory"],
-      "summary": "Hand-checked directory of 130+ AI-coded browser games tracking tool/engine provenance, Vibe Jam winners, and MCP discovery."
-    },
-    {
       "id": "vibegames-io",
       "name": "VibeGames.io",
       "url": "https://vibegames.io/",
@@ -341,6 +328,19 @@
       "mcp_endpoint": null,
       "monetization": ["free-directory"],
       "summary": "Category-indexed directory of early and ongoing vibe-coded browser games spanning simulators, FPS, open-world, and 3D runners."
+    },
+    {
+      "id": "cursor-vibe-jam",
+      "name": "Cursor Vibe Jam",
+      "url": "https://vibejam.com/",
+      "tier": "primary",
+      "archetype": "directory-jam-hub",
+      "creation_mode": "external-agents",
+      "tech_stack": ["HTML5", "Three.js", "WebGL"],
+      "mcp_support": true,
+      "mcp_endpoint": "https://vibejam.com/mcp",
+      "monetization": ["jam-cash-prizes"],
+      "summary": "Flagship annual AI game jam (90%+ AI-coded rule) featuring Three.js cross-game Portal Webrings, cash prizes, and a public MCP server."
     },
     {
       "id": "foundplay",

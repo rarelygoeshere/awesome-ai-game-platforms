@@ -50,16 +50,17 @@ Platforms where coding agents (Claude Code, Cursor, Codex) publish games directl
 
 Sites that list, rank, or host jams for AI-built browser games.
 
-- **[Cursor Vibe Jam](https://vibejam.com/)** — Annual AI game jam with cash prizes (`vibejam.com/mcp`).
-- **[Vibecode.game](https://vibecode.game/vibe-coded-games)** — AI game directory and cash-prize jams.
-- **[VibeGamer](https://vibegamer.io/)** — Large AI game directory with live player charts.
-- **[Vibe1Up](https://vibe1up.com/)** — AI game list with daily link checks and prompt recipes.
-- **[ThreeJS.cc](https://threejs.cc/en/)** — 3D WebGL gallery with Claude and GPT game sections.
-- **[VibeTopList](https://vibetoplist.com/)** — Ranked list of AI games for web, mobile, and PC.
-- **[AI Built Games](https://aibuiltgames.com/)** — Playable AI game directory with API and MCP support.
-- **[Zadely](https://zadely.com/)** — Hand-checked AI browser game list with MCP support.
-- **[VibeGames.io](https://vibegames.io/)** — Simple category list of AI browser games.
-- **[VibeGame.shop](https://vibegame.shop/)** — Curated AI and indie games with credits and build stories.
+- **[ThreeJS.cc](https://threejs.cc/en/)** — 1,400+ Three.js games, WebGL demos, and open-source projects.
+- **[VibeGamer](https://vibegamer.io/)** — AI browser games hunted from X with live charts.
+- **[Zadely](https://zadely.com/)** — 130+ free AI browser games with tool credits.
+- **[VibeTopList](https://vibetoplist.com/)** — Monthly-voted toplist of AI-built indie games.
+- **[Vibe1Up](https://vibe1up.com/)** — 1,200+ AI browser games with starter prompt recipes.
+- **[Astrocade](https://www.astrocade.com/)** — Play free creator-made browser games, or make your own.
+- **[Vibecode.game](https://vibecode.game/vibe-coded-games)** — AI game list with tool filters and community scores.
+- **[AI Built Games](https://aibuiltgames.com/)** — 260+ free browser games coded with AI tools.
+- **[VibeGames.io](https://vibegames.io/)** — Simple directory of vibe-coded browser games to play.
+- **[VibeGame.shop](https://vibegame.shop/)** — Handpicked AI browser games with prompts and build logs.
+- **[Cursor Vibe Jam](https://vibejam.com/)** — Annual AI game jam with 900+ games and $50K+ prizes.
 
 ---
 
