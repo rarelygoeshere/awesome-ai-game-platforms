@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-21",
   "repository": "https://github.com/rarelygoeshere/awesome-vibe-gaming-platforms",
   "platforms": [
     {
@@ -328,6 +328,19 @@
       "mcp_endpoint": null,
       "monetization": ["free-directory"],
       "summary": "Category-indexed directory of early and ongoing vibe-coded browser games spanning simulators, FPS, open-world, and 3D runners."
+    },
+    {
+      "id": "vibegame-shop",
+      "name": "VibeGame.shop",
+      "url": "https://vibegame.shop/",
+      "tier": "primary",
+      "archetype": "directory-jam-hub",
+      "creation_mode": "external-agents",
+      "tech_stack": ["HTML5", "Web", "iOS"],
+      "mcp_support": false,
+      "mcp_endpoint": null,
+      "monetization": ["free-directory"],
+      "summary": "Curated AI and indie games with credits and build stories."
     },
     {
       "id": "cursor-vibe-jam",
