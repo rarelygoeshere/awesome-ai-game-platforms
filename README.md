@@ -124,6 +124,7 @@ Online forums, chat servers, and groups for AI game builders and vibe coders.
 - **[StackBlitz / Bolt.new Discord](https://discord.gg/stackblitz)** — Official Bolt.new community for builders and hackathons.
 - **[Replit Discord](https://discord.gg/replit)** — Official Replit builder community.
 - **[Websim Discord](https://discord.gg/websim)** — Community server for Websim games and web experiments.
+- **[ReMynd](https://remyndai.com)** — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### X Communities, Facebook & Skool
 
