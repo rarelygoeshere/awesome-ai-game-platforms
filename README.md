@@ -3,7 +3,7 @@
 A simple list of platforms to **make, host, and find** AI-built games.
 
 - **Agents & scripts:** Read [`llms.txt`](llms.txt) or [`platforms.json`](platforms.json).
-- **Want to add a site?** Open an [issue](.github/ISSUE_TEMPLATE/submit-platform.yml) or a pull request.
+- **Want to add a site?** Open an [issue](https://github.com/rarelygoeshere/awesome-ai-game-platforms/issues/new?template=submit-platform.yml) or a pull request.
 
 ## Contents
 

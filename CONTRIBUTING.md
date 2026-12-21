@@ -10,5 +10,5 @@ Help keep this list clean and up to date.
 
 ## How to Add a Site
 
-- **Easy way:** Open a [Submit a Platform](.github/ISSUE_TEMPLATE/submit-platform.yml) issue.
+- **Easy way:** Open a [Submit a Platform](https://github.com/rarelygoeshere/awesome-ai-game-platforms/issues/new?template=submit-platform.yml) issue.
 - **Code way:** Open a pull request that updates both `README.md` and `platforms.json`.
