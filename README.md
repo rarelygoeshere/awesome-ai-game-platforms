@@ -59,6 +59,7 @@ Sites that list, rank, or host jams for AI-built browser games.
 - **[AI Built Games](https://aibuiltgames.com/)** — Playable AI game directory with API and MCP support.
 - **[Zadely](https://zadely.com/)** — Hand-checked AI browser game list with MCP support.
 - **[VibeGames.io](https://vibegames.io/)** — Simple category list of AI browser games.
+- **[VibeGame.shop](https://vibegame.shop/)** — Curated AI and indie games with credits and build stories.
 
 ---
 
