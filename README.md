@@ -21,12 +21,12 @@ Websites where you type a prompt to make, remix, and play games.
 
 - **[Astrocade](https://www.astrocade.com/)** — Make, remix, and play mobile and web games. Pays creators.
 - **[Remix](https://remix.gg/)** — Make and remix web and mobile games. Pays creators.
-- **[Rosebud AI](https://rosebud.ai/play)** — Make 2D and 3D web games. Exports to Steam.
-- **[Tesana](https://tesana.com/play)** — Make TypeScript 2D and 3D games. Has a game store.
-- **[Seele AI](https://www.seeles.ai/)** — Make 2D and 3D games. Exports to Unity.
-- **[Whimcade](https://whimcade.com/)** — Make 2D and 3D browser games from one paragraph.
+- **[Rosebud AI](https://rosebud.ai/play)** — Make 2D/3D web games. Exports to Steam.
+- **[Tesana](https://tesana.com/play)** — Make 2D/3D TypeScript games; browse thousands of free games.
+- **[Seele AI](https://www.seeles.ai/)** — No-code 2D/3D game maker with Unity export.
+- **[Whimcade](https://whimcade.com/)** — Make 2D/3D browser games from one paragraph.
 - **[Crayon AI](https://usecrayon.ai/)** — Make games with AI testing. Exports to Steam and mobile.
-- **[Chatforce](https://chatforce.com/)** — Make 2D and 3D games from text and images.
+- **[Chatforce](https://chatforce.com/)** — Make 2D/3D games from text or images, with multiplayer.
 - **[CodeWisp](https://codewisp.ai/)** — Make games with AI chat and visual code blocks.
 - **[PlayMix](https://playmix.ai/)** — Make web games and animated game sprites.
 - **[Cinevva](https://app.cinevva.com/)** — Make 2D/3D web games, plus a desktop 3D tool.
@@ -38,11 +38,11 @@ Websites where you type a prompt to make, remix, and play games.
 
 Platforms where coding agents (Claude Code, Cursor, Codex) publish games directly.
 
-- **[AIGameShare](https://www.aigameshare.com/)** — Host HTML5 games via MCP (`aigameshare.com/mcp`). Pays creators.
-- **[PlayDrop](https://www.playdrop.ai/)** — Host HTML5 games via MCP (`mcp.playdrop.ai/mcp`). Supports multiplayer.
-- **[Oryn](https://oryn.dev/)** — Build and host Babylon.js games via MCP (`oryn.dev/api/mcp`).
-- **[Summer Engine](https://www.summerengine.com/)** — Open-source AI game engine with MCP and CLI tools.
-- **[VibeGaming](https://vibegaming.top/)** — Host plain HTML and JS games with P2P multiplayer.
+- **[AIGameShare](https://www.aigameshare.com/)** — Host HTML5 games via MCP (`aigameshare.com/mcp`), with leaderboards. Pays creators.
+- **[PlayDrop](https://www.playdrop.ai/)** — Host solo or multiplayer HTML5 games via MCP (`mcp.playdrop.ai/mcp`).
+- **[Oryn](https://oryn.dev/)** — Build and host 2D/3D games via MCP (`oryn.dev/api/mcp`), with source export.
+- **[Summer Engine](https://www.summerengine.com/)** — Open-source 2D/3D AI game engine with MCP and Steam export.
+- **[VibeGaming](https://vibegaming.top/)** — Human-reviewed HTML/JS games with P2P multiplayer (Vietnamese).
 
 ---
 
@@ -69,14 +69,13 @@ Sites that list, rank, or host jams for AI-built browser games.
 Broad AI builders or indie stores that include a small AI game section.
 
 - **[Foundplay](https://foundplay.io/)** — Browser game list with AI game collections (`foundplay.io/mcp`).
-- **[Websim](https://websim.com/)** — Make and remix web games, apps, and memes.
+- **[Websim](https://websim.com/)** — Create and remix browser games, worlds, and multiplayer feeds.
 - **[BuiltByVibe](https://builtbyvibe.dev/)** — AI app directory with a Games filter.
 - **[itch.io](https://itch.io/games/tag-vibe-coding)** — Indie game store with a `vibe-coding` tag.
 - **[Poki.ai](https://poki.ai/)** — Daily AI mods of Poki web games.
 - **[Bolt.new](https://bolt.new/)** — AI app builder with a Games gallery.
-- **[Lovable](https://lovable.dev/)** — AI web app builder that hosts game jams.
+- **[Lovable](https://lovable.dev/)** — General AI app builder; occasionally hosts game jams.
 - **[Replit](https://replit.com/)** — Cloud code editor with a 3D game starter.
-- **[Claude Artifacts](https://claude.ai/artifacts)** — Shareable React and HTML5 mini-games from Claude.
 - **[v0](https://v0.dev/)** — AI UI builder with game templates.
 
 ---
@@ -102,24 +101,26 @@ Online forums, chat servers, and groups for AI game builders and vibe coders.
 
 ### Discord Servers (AI Game Dev & Platforms)
 
-- **[AI Game Dev (`r/aigamedev`)](https://discord.gg/pV8fGD84R)** — Builders and feedback for `r/aigamedev`.
+*Note: Random Discord invite codes sometimes expire — if a link breaks, check the platform's site or subreddit.*
+
+- **[AI Game Dev (`r/aigamedev`)](https://discord.com/invite/6yrzsDJVGp)** — Builders and feedback for `r/aigamedev`.
 - **[Rosebud AI Discord](https://discord.com/invite/rosebud-ai)** — Rosebud community with weekly $1K game jams.
 - **[Astrocade Discord](https://discord.gg/Astrocade)** — Astrocade creators and players.
 - **[Remix Discord](https://discord.gg/remix-gg)** — Remix game makers.
 - **[Whimcade Discord](https://discord.gg/JY5bjTHkqE)** — Whimcade builders and Build-Off jams.
 - **[Summer Engine Discord](https://discord.gg/summerengine)** — Summer Engine users and weekly jams.
 - **[Verse8 Discord](https://discord.gg/verse8-official)** — Verse8 creators and IP game contests.
-- **[CodeWisp Discord](https://discord.gg/QwYHZFpzpz)** — CodeWisp game makers.
+- **[CodeWisp Discord](https://discord.com/invite/q4s6bfCbYX)** — CodeWisp game makers.
 - **[PlayMix Discord](https://discord.com/invite/ENQxsaBJqd)** — PlayMix creators.
 - **[Perchance AI Games](https://discord.gg/Ufss76PcD)** — Share free AI games built on Perchance.
 
 ### Discord Servers (Vibe Coding & AI Tools)
 
 - **[Cursor Discord](https://discord.gg/cursor)** — Cursor AI coding community.
-- **[Claude Developers](https://discord.gg/claude-developers)** — Anthropic developer community.
+- **[Claude Developers](https://discord.com/invite/anthropic)** — Anthropic developer community.
 - **[Claude Code Community](https://discord.gg/claude-code)** — Claude Code and AI builders.
 - **[r/vibecoding Discord](https://discord.com/invite/vibecoding)** — Community for `r/vibecoding` and VibeJam events.
-- **[r/VibeCodeDevs Discord](https://discord.gg/t7SD4ThKuE)** — Share vibe-coded demos and get feedback.
+- **[r/VibeCodeDevs Discord](https://discord.gg/t7SD4ThKuE)** — Now Breadcrumbs; vibe-coded demos and agentic AI chat.
 - **[BridgeMind Discord](https://discord.gg/bridgemind)** — Share vibe-coded builds and agent tips.
 - **[Latent Space Discord](https://discord.gg/xJJMRaWCRt)** — AI engineer and vibe coder chat.
 - **[Lovable Discord](https://discord.gg/lovable-dev)** — Lovable builders and hackathons.

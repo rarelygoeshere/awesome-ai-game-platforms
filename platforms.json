@@ -366,7 +366,7 @@
       "mcp_support": true,
       "mcp_endpoint": "https://foundplay.io/mcp",
       "monetization": ["free-directory"],
-      "summary": "5,100+ free indie and AI-made browser games with dedicated AI games, Claude Fable, and Vibe Jam 2026 collections plus MCP."
+      "summary": "5,600+ free indie and AI-made browser games with dedicated AI games, Claude Fable, and Vibe Jam 2026 collections plus MCP."
     },
     {
       "id": "websim",
@@ -458,19 +458,6 @@
       "mcp_endpoint": null,
       "monetization": ["subscriptions"],
       "summary": "Cloud IDE and AI software agent offering a dedicated '3D Game' starter prompt and game-builder workflows."
-    },
-    {
-      "id": "claude-artifacts",
-      "name": "Claude Artifacts",
-      "url": "https://claude.ai/artifacts",
-      "tier": "secondary",
-      "archetype": "general-ai-chat-sandbox",
-      "creation_mode": "in-house",
-      "tech_stack": ["React", "HTML5", "SVG", "Canvas"],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": ["subscriptions"],
-      "summary": "Anthropic's shareable artifact showcase frequently used for single-file playable mini-games and simulations."
     },
     {
       "id": "v0",
@@ -644,7 +631,7 @@
     {
       "id": "discord-aigamedev",
       "name": "AI Game Dev Discord (r/aigamedev)",
-      "url": "https://discord.gg/pV8fGD84R",
+      "url": "https://discord.com/invite/6yrzsDJVGp",
       "tier": "community",
       "archetype": "community-discord",
       "creation_mode": "external-agents",
@@ -735,7 +722,7 @@
     {
       "id": "discord-codewisp",
       "name": "CodeWisp Discord",
-      "url": "https://discord.gg/QwYHZFpzpz",
+      "url": "https://discord.com/invite/q4s6bfCbYX",
       "tier": "community",
       "archetype": "community-discord",
       "creation_mode": "in-house",
@@ -787,7 +774,7 @@
     {
       "id": "discord-claude-developers",
       "name": "Claude Developers Discord",
-      "url": "https://discord.gg/claude-developers",
+      "url": "https://discord.com/invite/anthropic",
       "tier": "community",
       "archetype": "community-discord",
       "creation_mode": "external-agents",
