@@ -336,7 +336,7 @@
       "tier": "primary",
       "archetype": "directory-jam-hub",
       "creation_mode": "external-agents",
-      "tech_stack": ["HTML5", "WebGL", "Three.js"],
+      "tech_stack": ["HTML5", "Web", "iOS"],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": ["free-directory"],
