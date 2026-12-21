@@ -1,0 +1,63 @@
+name: Validate Data & Sync
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'README.md'
+      - 'platforms.json'
+  pull_request:
+    paths:
+      - 'README.md'
+      - 'platforms.json'
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate platforms.json and README sync
+        run: |
+          python3 - <<'EOF'
+          import json, re, sys
+
+          with open("platforms.json", encoding="utf-8") as f:
+              data = json.load(f)
+
+          platforms = data.get("platforms", [])
+          required = ("id", "name", "url", "tier", "summary")
+          ids, urls = set(), set()
+          errors = []
+
+          for i, p in enumerate(platforms):
+              for key in required:
+                  if not p.get(key):
+                      errors.append(f"Entry #{i} ({p.get('id', '?')}) missing required field: {key}")
+              pid = p.get("id")
+              url = p.get("url", "").rstrip("/")
+              if pid in ids:
+                  errors.append(f"Duplicate id: {pid}")
+              ids.add(pid)
+              if url in urls:
+                  errors.append(f"Duplicate url: {p.get('url')}")
+              urls.add(url)
+
+          with open("README.md", encoding="utf-8") as f:
+              readme = f.read()
+
+          # Check links inside main platform & community sections (exclude Companion GitHub Lists & header)
+          sections = readme.split("### Companion GitHub Lists")[0]
+          readme_urls = set()
+          for match in re.finditer(r"^- \*\*\[[^\]]+\]\((https?://[^)]+)\)\*\*", sections, re.M):
+              readme_urls.add(match.group(1).rstrip("/"))
+
+          missing_in_json = sorted(readme_urls - urls)
+          if missing_in_json:
+              errors.append("URLs in README.md missing from platforms.json:\n  " + "\n  ".join(missing_in_json))
+
+          if errors:
+              print("Validation failed:\n" + "\n".join(errors), file=sys.stderr)
+              sys.exit(1)
+
+          print(f"OK: {len(platforms)} entries valid, {len(readme_urls)} README links synced with platforms.json.")
+          EOF
