@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-18",
-  "repository": "https://github.com/rarelygoeshere/awesome-vibe-gaming-platforms",
+  "last_updated": "2026-12-21",
+  "repository": "https://github.com/rarelygoeshere/awesome-ai-game-platforms",
   "platforms": [
     {
       "id": "astrocade",
@@ -236,7 +236,7 @@
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": ["free-showcase"],
-      "summary": "Curated 3D/WebGL showcase (~970+ works) with dedicated AI-model topic hubs (Claude Fable 5.2, GPT-6.3 Astra) and open-source repo links."
+      "summary": "Curated 3D/WebGL showcase (1,400+ demos, games, and open-source projects) with dedicated AI-model topic hubs and repo links."
     },
     {
       "id": "vibegamer",
@@ -288,7 +288,7 @@
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": ["free-editorial"],
-      "summary": "Curated catalog of 1,160+ AI browser games with daily automated link verification, Wayback backups, and remixable 'Starter recipes'."
+      "summary": "Curated catalog of 1,200+ AI browser games with daily automated link verification, Wayback backups, and remixable 'Starter recipes'."
     },
     {
       "id": "vibecode-game",
@@ -328,6 +328,19 @@
       "mcp_endpoint": null,
       "monetization": ["free-directory"],
       "summary": "Category-indexed directory of early and ongoing vibe-coded browser games spanning simulators, FPS, open-world, and 3D runners."
+    },
+    {
+      "id": "vibegame-shop",
+      "name": "VibeGame.shop",
+      "url": "https://vibegame.shop/",
+      "tier": "primary",
+      "archetype": "directory-jam-hub",
+      "creation_mode": "external-agents",
+      "tech_stack": ["HTML5", "WebGL", "Three.js"],
+      "mcp_support": false,
+      "mcp_endpoint": null,
+      "monetization": ["free-directory"],
+      "summary": "Handpicked directory of vibe-coded and indie browser games featuring gameplay, AI tool credits, prompts, and build logs."
     },
     {
       "id": "cursor-vibe-jam",

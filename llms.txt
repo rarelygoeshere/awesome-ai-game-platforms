@@ -4,7 +4,7 @@ A list of platforms to make, host, and find AI-built games.
 
 ## Files
 
-- [platforms.json](https://raw.githubusercontent.com/rarelygoeshere/awesome-ai-game-platforms/main/platforms.json): Structured JSON list of all 36 platforms, tech stacks, and MCP URLs.
+- [platforms.json](https://raw.githubusercontent.com/rarelygoeshere/awesome-ai-game-platforms/main/platforms.json): Structured JSON list of all 37 platforms, 44 communities, tech stacks, and MCP URLs.
 - [README.md](https://raw.githubusercontent.com/rarelygoeshere/awesome-ai-game-platforms/main/README.md): Short human-readable list.
 
 ## MCP Endpoints
