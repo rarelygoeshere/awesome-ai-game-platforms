@@ -126,7 +126,6 @@ Online forums, chat servers, and groups for AI game builders and vibe coders.
 - **[Lovable Discord](https://discord.gg/lovable-dev)** — Lovable builders and hackathons.
 - **[StackBlitz / Bolt.new Discord](https://discord.gg/stackblitz)** — Bolt.new builders and hackathons.
 - **[Replit Discord](https://discord.gg/replit)** — Replit builder community.
-- **[Websim Discord](https://discord.gg/websim)** — Websim games and web experiments.
 
 ### X Communities, Facebook & Skool
 
@@ -143,4 +142,4 @@ Online forums, chat servers, and groups for AI game builders and vibe coders.
 - **[awesome-ai-games](https://github.com/aviaryan/awesome-ai-games)** — Classic browser games remade with AI.
 - **[awesome-vibe-coding-websites](https://github.com/liyupi/awesome-vibe-coding-websites)** — Prompt templates and 3D game demos by 16 AI models.
 - **[awesome-vibecoding (roboco-io)](https://github.com/roboco-io/awesome-vibecoding)** — General vibe coding tools and guides.
-- **[awesome-vibe-coding (tysoncung)](https://github.com/tysoncung/awesome-vibe-coding)** — 296+ AI coding tools and assistants.
+- **[awesome-vibe-coding (tysoncung)](https://github.com/tysoncung/awesome-vibe-coding)** — AI coding assistants and tools (Cursor, Claude, Windsurf).

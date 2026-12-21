@@ -889,19 +889,6 @@
       "summary": "Official Replit builder community."
     },
     {
-      "id": "discord-websim",
-      "name": "Websim Discord",
-      "url": "https://discord.gg/websim",
-      "tier": "community",
-      "archetype": "community-discord",
-      "creation_mode": "in-house",
-      "tech_stack": ["Discord", "Websim"],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": [],
-      "summary": "Community server for Websim games and web experiments."
-    },
-    {
       "id": "x-vibe-coding",
       "name": "Vibe Coding (X Community)",
       "url": "https://x.com/i/communities/1898129646782497027",
