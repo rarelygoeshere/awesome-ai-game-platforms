@@ -20,12 +20,12 @@ body:
   - type: dropdown
     id: category
     attributes:
-      label: Archetype / Category
+      label: Category
       options:
-        - Prompt-to-Game Studio & Social Arcade
-        - Agent-Native Hosting Portal / MCP Ecosystem
-        - Discovery Directory, Toplist, or Jam Hub
-        - Partial / General Platform with Vibe-Game Section
+        - Make Games (AI Studios)
+        - Host Games (MCP & Portals)
+        - Find Games (Directories & Jams)
+        - General Platforms (With Game Sections)
     validations:
       required: true
   - type: input
