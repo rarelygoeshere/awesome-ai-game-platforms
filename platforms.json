@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "repository": "https://github.com/rarelygoeshere/awesome-ai-game-platforms",
   "platforms": [
     {
@@ -265,6 +265,20 @@
       "summary": "Hand-checked directory of 130+ AI-coded browser games tracking tool/engine provenance, Vibe Jam winners, and MCP discovery."
     },
     {
+      "id": "patch",
+      "name": "Patch",
+      "url": "https://patch.gg/",
+      "tier": "primary",
+      "archetype": "agent-portal-mcp",
+      "creation_mode": "external-agents",
+      "tech_stack": ["HTML5", "Web", "Windows Desktop", "CLI (pch)", "Cloud Blender"],
+      "mcp_support": true,
+      "mcp_endpoint": "https://patch.gg/api/mcp",
+      "llms_txt": "https://patch.gg/llms.txt",
+      "monetization": ["free-play", "cloud-credits", "builders-fund"],
+      "summary": "Browser and Windows game platform where coding agents build, test, and publish via CLI (pch) and MCP, with an open-source asset/effect/system library and Cloud Blender."
+    },
+    {
       "id": "vibetoplist",
       "name": "VibeTopList",
       "url": "https://vibetoplist.com/",
@@ -289,6 +303,20 @@
       "mcp_endpoint": null,
       "monetization": ["free-editorial"],
       "summary": "Curated catalog of 1,200+ AI browser games with daily automated link verification, Wayback backups, and remixable 'Starter recipes'."
+    },
+    {
+      "id": "tslop-games",
+      "name": "TSlop Games",
+      "url": "https://games.tslop.org/",
+      "tier": "primary",
+      "archetype": "creator-arcade",
+      "creation_mode": "external-agents",
+      "tech_stack": ["HTML5", "Web", "Unreal Engine", "macOS", "Windows"],
+      "mcp_support": false,
+      "mcp_endpoint": null,
+      "monetization": ["free"],
+      "creator_url": "https://www.youtube.com/@t3dotgg",
+      "summary": "Retro-styled arcade collection of free AI-built browser and desktop games by Theo (t3.gg), featuring Slopqwop, Slopwater, Slopwater (Opus 5.6 Edition), Bellmore, and Bellmanor."
     },
     {
       "id": "vibecode-game",
