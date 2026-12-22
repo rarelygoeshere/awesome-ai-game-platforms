@@ -57,7 +57,7 @@ Sites that list, rank, or host jams for AI-built browser games.
 - **[VibeTopList](https://vibetoplist.com/)** — Monthly-voted toplist of AI-built indie games.
 - **[Vibe1Up](https://vibe1up.com/)** — 1,200+ AI browser games with starter prompt recipes.
 - **[Astrocade](https://www.astrocade.com/)** — Play free creator-made browser games, or make your own.
-- **[TSlop Games](https://games.tslop.org/)** — Free AI-built browser and desktop games by [Theo](https://www.youtube.com/@t3dotgg) (Slopqwop, Slopwater & more).
+- **[TSlop Games](https://games.tslop.org/)** — Free AI-built browser and desktop games by [Theo](https://www.youtube.com/@theo) (Slopqwop, Slopwater & more).
 - **[Vibecode.game](https://vibecode.game/vibe-coded-games)** — AI game list with tool filters and community scores.
 - **[AI Built Games](https://aibuiltgames.com/)** — 260+ free browser games coded with AI tools.
 - **[VibeGames.io](https://vibegames.io/)** — Simple directory of vibe-coded browser games to play.
