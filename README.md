@@ -26,11 +26,10 @@ Websites where you type a prompt to make, remix, and play games.
 - **[Tesana](https://tesana.com/play)** — Make 2D/3D TypeScript games; browse thousands of free games.
 - **[Seele AI](https://www.seeles.ai/)** — No-code 2D/3D game maker with Unity export.
 - **[Whimcade](https://whimcade.com/)** — Make 2D/3D browser games from one paragraph.
-- **[Crayon AI](https://usecrayon.ai/)** — Make games with AI testing. Exports to Steam and mobile.
 - **[Chatforce](https://chatforce.com/)** — Make 2D/3D games from text or images, with multiplayer.
 - **[CodeWisp](https://codewisp.ai/)** — Make games with AI chat and visual code blocks.
 - **[PlayMix](https://playmix.ai/)** — Make web games and animated game sprites.
-- **[Cinevva](https://app.cinevva.com/)** — Make 2D/3D web games, plus a desktop 3D tool.
+- **[Oryn](https://oryn.dev/)** — Make and host 2D/3D games with multiplayer and source export.
 - **[Verse8](https://verse8.io/)** — Make AI games and join branded game jams.
 
 ---
@@ -41,9 +40,7 @@ Platforms where coding agents (Claude Code, Cursor, Codex) publish games directl
 
 - **[AIGameShare](https://www.aigameshare.com/)** — Host HTML5 games via MCP (`aigameshare.com/mcp`), with leaderboards. Pays creators.
 - **[PlayDrop](https://www.playdrop.ai/)** — Host solo or multiplayer HTML5 games via MCP (`mcp.playdrop.ai/mcp`).
-- **[Oryn](https://oryn.dev/)** — Build and host 2D/3D games via MCP (`oryn.dev/api/mcp`), with source export.
 - **[Summer Engine](https://www.summerengine.com/)** — Open-source 2D/3D AI game engine with MCP and Steam export.
-- **[VibeGaming](https://vibegaming.top/)** — Human-reviewed HTML/JS games with P2P multiplayer (Vietnamese).
 
 ---
 
@@ -71,12 +68,9 @@ Broad AI builders or indie stores that include a small AI game section.
 - **[Websim](https://websim.com/)** — Create and remix browser games, worlds, and multiplayer feeds.
 - **[Tripo 3D Gallery](https://www.tripo3d.ai/3d-ai-slop/gallery)** — 1,800+ AI 3D demos and games (180+ playable, prompts).
 - **[BuiltByVibe](https://builtbyvibe.dev/)** — AI app directory with a Games filter.
-- **[itch.io](https://itch.io/games/tag-vibe-coding)** — Indie game store with a `vibe-coding` tag.
-- **[Poki.ai](https://poki.ai/)** — Daily AI mods of Poki web games.
-- **[Bolt.new](https://bolt.new/)** — AI app builder with a Games gallery.
-- **[Lovable](https://lovable.dev/)** — General AI app builder; occasionally hosts game jams.
+- **[itch.io](https://itch.io/)** — Major indie game store hosting many AI-built browser games.
 - **[Replit](https://replit.com/)** — Cloud code editor with a 3D game starter.
-- **[v0](https://v0.dev/)** — AI UI builder with game templates.
+- **[v0](https://v0.app/)** — AI UI builder with game templates.
 
 ---
 

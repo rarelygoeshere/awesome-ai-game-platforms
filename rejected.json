@@ -61,6 +61,66 @@
       "rejected_at": "2026-12-23",
       "reason": "Out of scope — general gaming news, deals, and promo-codes portal using AI automation, not a platform for AI-built games.",
       "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/issues/4"
+    },
+    {
+      "id": "crayon-ai",
+      "name": "Crayon AI",
+      "url": "https://usecrayon.ai/",
+      "match_scope": "domain",
+      "section": "Make Games (AI Studios)",
+      "rejected_at": "2026-12-23",
+      "reason": "Broken inline game embeds (CORS/CSP errors), HTTP 400 image errors, and missing arcade thumbnails.",
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/blob/main/REJECTED.md"
+    },
+    {
+      "id": "cinevva",
+      "name": "Cinevva",
+      "url": "https://app.cinevva.com/",
+      "match_scope": "domain",
+      "section": "Make Games (AI Studios)",
+      "rejected_at": "2026-12-23",
+      "reason": "Direct /create page rendered blank; site is cluttered across ads, articles, rigging tools, and third-party arcade games.",
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/blob/main/REJECTED.md"
+    },
+    {
+      "id": "vibegaming",
+      "name": "VibeGaming",
+      "url": "https://vibegaming.top/",
+      "match_scope": "domain",
+      "section": "Host Games (MCP & Portals)",
+      "rejected_at": "2026-12-23",
+      "reason": "Site offline/unreachable (HTTP 530 Cloudflare Tunnel Error 1033).",
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/blob/main/REJECTED.md"
+    },
+    {
+      "id": "poki-ai",
+      "name": "Poki.ai",
+      "url": "https://poki.ai/",
+      "match_scope": "domain",
+      "section": "General Platforms (With Game Sections)",
+      "rejected_at": "2026-12-23",
+      "reason": "Tiny mobile-only experiment (12 mods across 4 Poki games) with broken playback on desktop.",
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/blob/main/REJECTED.md"
+    },
+    {
+      "id": "bolt-new",
+      "name": "Bolt.new",
+      "url": "https://bolt.new/",
+      "match_scope": "domain",
+      "section": "General Platforms (With Game Sections)",
+      "rejected_at": "2026-12-23",
+      "reason": "General AI web/SaaS builder with no Games gallery or game templates left.",
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/blob/main/REJECTED.md"
+    },
+    {
+      "id": "lovable",
+      "name": "Lovable",
+      "url": "https://lovable.dev/",
+      "match_scope": "domain",
+      "section": "General Platforms (With Game Sections)",
+      "rejected_at": "2026-12-23",
+      "reason": "General AI business/internal-tool app builder with no dedicated Games focus (re-add if it launches a games gallery or major jam).",
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/blob/main/REJECTED.md"
     }
   ]
 }

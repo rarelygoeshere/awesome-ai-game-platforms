@@ -82,19 +82,6 @@
       "summary": "One-paragraph 'wish' prompt builder for HTML5/3D games featuring tiered art pipelines, multiplayer lobbies, quests, and Build-Off jams."
     },
     {
-      "id": "crayon-ai",
-      "name": "Crayon AI",
-      "url": "https://usecrayon.ai/",
-      "tier": "primary",
-      "archetype": "studio-social-arcade",
-      "creation_mode": "in-house",
-      "tech_stack": ["Web", "Steam", "iOS", "Android"],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": ["saas"],
-      "summary": "Multi-agent game studio with an automated QA playtesting agent and one-click publishing to Crayon Arcade, Steam, and mobile."
-    },
-    {
       "id": "chatforce",
       "name": "Chatforce",
       "url": "https://chatforce.com/",
@@ -134,17 +121,17 @@
       "summary": "Multimodal prompt-to-game platform integrating Art AI and Animate AI sprite-sheet tools with an instant-play community feed."
     },
     {
-      "id": "cinevva",
-      "name": "Cinevva",
-      "url": "https://app.cinevva.com/",
+      "id": "oryn",
+      "name": "Oryn",
+      "url": "https://oryn.dev/",
       "tier": "primary",
       "archetype": "studio-social-arcade",
       "creation_mode": "in-house",
-      "tech_stack": ["2D", "3D", "Web", "Desktop Studio"],
+      "tech_stack": ["TypeScript", "Babylon.js", "2D", "3D", "Web"],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["freemium"],
-      "summary": "Sentence-to-game browser arcade with remixing, recurring Cinevva Vibe Jams, and a companion desktop 3D rigging/asset studio."
+      "monetization": ["subscriptions", "credit-packs"],
+      "summary": "AI game maker for 2D/3D web, mobile, and Steam games with built-in multiplayer, subdomain hosting, and full source-code export."
     },
     {
       "id": "verse8",
@@ -187,19 +174,6 @@
       "summary": "Zero-cost hosting portal with MCP connector and open-source agent plugins, persistent updateable URLs, and social party multiplayer."
     },
     {
-      "id": "oryn",
-      "name": "Oryn",
-      "url": "https://oryn.dev/",
-      "tier": "primary",
-      "archetype": "agent-portal-mcp",
-      "creation_mode": "hybrid",
-      "tech_stack": ["TypeScript", "Babylon.js", "2D", "3D", "Web"],
-      "mcp_support": true,
-      "mcp_endpoint": "https://oryn.dev/api/mcp",
-      "monetization": ["free-open-source-exports"],
-      "summary": "Prompt-to-game TypeScript/Babylon.js platform with hosted MCP for Claude Code/Cursor/Codex, community remixing, and MIT GitHub exports."
-    },
-    {
       "id": "summer-engine",
       "name": "Summer Engine",
       "url": "https://www.summerengine.com/",
@@ -211,19 +185,6 @@
       "mcp_endpoint": null,
       "monetization": ["free-engine", "storefront-distribution"],
       "summary": "AI-native engine with open-source MCP & CLI for external coding agents, 239K+ free assets, managed multiplayer, and multi-platform exports."
-    },
-    {
-      "id": "vibegaming",
-      "name": "VibeGaming",
-      "url": "https://vibegaming.top/",
-      "tier": "primary",
-      "archetype": "agent-portal",
-      "creation_mode": "external-agents",
-      "tech_stack": ["HTML5", "JavaScript", "WebRTC P2P"],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": ["free-community"],
-      "summary": "Human-reviewed portal for plain HTML/JS vibe-coded games featuring built-in P2P multiplayer, voice chat, spectating, and touch controls."
     },
     {
       "id": "threejs-cc",
@@ -397,9 +358,9 @@
       "summary": "General directory of vibe-coded apps and DevTools featuring a dedicated Games category filter, AI-tool badges, and MCP server."
     },
     {
-      "id": "itch-io-vibe-coding",
-      "name": "itch.io (vibe-coding tag)",
-      "url": "https://itch.io/games/tag-vibe-coding",
+      "id": "itch-io",
+      "name": "itch.io",
+      "url": "https://itch.io/",
       "tier": "secondary",
       "archetype": "traditional-indie-portal",
       "creation_mode": "external-agents",
@@ -407,46 +368,7 @@
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": ["creator-sales-tips"],
-      "summary": "Mainstream indie game marketplace hosting active vibe-coding / vibe-coded community tags and AI game jams."
-    },
-    {
-      "id": "poki-ai",
-      "name": "Poki.ai",
-      "url": "https://poki.ai/",
-      "tier": "secondary",
-      "archetype": "experimental-portal-spinoff",
-      "creation_mode": "in-house",
-      "tech_stack": ["HTML5", "Web"],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": ["experimental"],
-      "summary": "Official experimental AI-modding spin-off of mainstream HTML5 portal Poki releasing community game mods."
-    },
-    {
-      "id": "bolt-new",
-      "name": "Bolt.new",
-      "url": "https://bolt.new/",
-      "tier": "secondary",
-      "archetype": "general-ai-app-builder",
-      "creation_mode": "in-house",
-      "tech_stack": ["React", "TypeScript", "HTML5", "Three.js"],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": ["subscriptions"],
-      "summary": "Full-stack browser AI app builder featuring a 'Games and entertainment' showcase gallery and major Vibe Jam sponsorship."
-    },
-    {
-      "id": "lovable",
-      "name": "Lovable",
-      "url": "https://lovable.dev/",
-      "tier": "secondary",
-      "archetype": "general-ai-app-builder",
-      "creation_mode": "in-house",
-      "tech_stack": ["React", "TypeScript", "Web"],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": ["subscriptions"],
-      "summary": "General AI full-stack app builder hosting occasional game hackathons and browser game builds."
+      "summary": "Major indie game marketplace hosting many AI-built and vibe-coded browser games across community tags and game jams."
     },
     {
       "id": "replit",
@@ -464,7 +386,7 @@
     {
       "id": "v0",
       "name": "v0",
-      "url": "https://v0.dev/",
+      "url": "https://v0.app/",
       "tier": "secondary",
       "archetype": "general-ai-ui-builder",
       "creation_mode": "in-house",
