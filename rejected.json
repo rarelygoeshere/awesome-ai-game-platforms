@@ -51,6 +51,16 @@
       "rejected_at": "2026-12-23",
       "reason": "Small library; most games are already listed on better sites.",
       "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/blob/main/REJECTED.md"
+    },
+    {
+      "id": "thewizard-gamer",
+      "name": "TheWizard Gamer",
+      "url": "https://thewizardgamer.com/",
+      "match_scope": "domain",
+      "section": "Find Games (Directories & Jams)",
+      "rejected_at": "2026-12-23",
+      "reason": "Out of scope — general gaming news, deals, and promo-codes portal using AI automation, not a platform for AI-built games.",
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/issues/4"
     }
   ]
 }
