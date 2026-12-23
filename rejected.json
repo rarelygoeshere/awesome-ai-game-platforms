@@ -10,7 +10,7 @@
       "section": "Find Games (Directories & Jams)",
       "rejected_at": "2026-12-23",
       "reason": "Lots of low-effort/slop games in the directory (Astrocade is still kept as an AI studio under Make Games).",
-      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/blob/main/REJECTED.md"
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/commit/83cb608"
     },
     {
       "id": "vibecode-game",
@@ -20,7 +20,7 @@
       "section": "Find Games (Directories & Jams)",
       "rejected_at": "2026-12-23",
       "reason": "Outdated directory (last updated July 2026).",
-      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/blob/main/REJECTED.md"
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/commit/83cb608"
     },
     {
       "id": "ai-built-games",
@@ -30,7 +30,7 @@
       "section": "Find Games (Directories & Jams)",
       "rejected_at": "2026-12-23",
       "reason": "Too many low-effort/slop games.",
-      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/blob/main/REJECTED.md"
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/commit/83cb608"
     },
     {
       "id": "vibegames-io",
@@ -40,7 +40,7 @@
       "section": "Find Games (Directories & Jams)",
       "rejected_at": "2026-12-23",
       "reason": "Too many low-effort/slop games.",
-      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/blob/main/REJECTED.md"
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/commit/83cb608"
     },
     {
       "id": "vibegame-shop",
@@ -50,7 +50,7 @@
       "section": "Find Games (Directories & Jams)",
       "rejected_at": "2026-12-23",
       "reason": "Small library; most games are already listed on better sites.",
-      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/blob/main/REJECTED.md"
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/commit/83cb608"
     },
     {
       "id": "thewizard-gamer",
@@ -59,7 +59,7 @@
       "match_scope": "domain",
       "section": "Find Games (Directories & Jams)",
       "rejected_at": "2026-12-23",
-      "reason": "Out of scope — general gaming news, deals, and promo-codes portal using AI automation, not a platform for AI-built games.",
+      "reason": "Out of scope \u2014 general gaming news, deals, and promo-codes portal using AI automation, not a platform for AI-built games.",
       "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/issues/4"
     },
     {
@@ -70,7 +70,7 @@
       "section": "Make Games (AI Studios)",
       "rejected_at": "2026-12-23",
       "reason": "Broken inline game embeds (CORS/CSP errors), HTTP 400 image errors, and missing arcade thumbnails.",
-      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/blob/main/REJECTED.md"
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/commit/89a3b6a"
     },
     {
       "id": "cinevva",
@@ -80,7 +80,7 @@
       "section": "Make Games (AI Studios)",
       "rejected_at": "2026-12-23",
       "reason": "Direct /create page rendered blank; site is cluttered across ads, articles, rigging tools, and third-party arcade games.",
-      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/blob/main/REJECTED.md"
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/commit/89a3b6a"
     },
     {
       "id": "vibegaming",
@@ -90,7 +90,7 @@
       "section": "Host Games (MCP & Portals)",
       "rejected_at": "2026-12-23",
       "reason": "Site offline/unreachable (HTTP 530 Cloudflare Tunnel Error 1033).",
-      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/blob/main/REJECTED.md"
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/commit/89a3b6a"
     },
     {
       "id": "poki-ai",
@@ -100,7 +100,7 @@
       "section": "General Platforms (With Game Sections)",
       "rejected_at": "2026-12-23",
       "reason": "Tiny mobile-only experiment (12 mods across 4 Poki games) with broken playback on desktop.",
-      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/blob/main/REJECTED.md"
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/commit/89a3b6a"
     },
     {
       "id": "bolt-new",
@@ -110,7 +110,7 @@
       "section": "General Platforms (With Game Sections)",
       "rejected_at": "2026-12-23",
       "reason": "General AI web/SaaS builder with no Games gallery or game templates left.",
-      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/blob/main/REJECTED.md"
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/commit/89a3b6a"
     },
     {
       "id": "lovable",
@@ -120,7 +120,7 @@
       "section": "General Platforms (With Game Sections)",
       "rejected_at": "2026-12-23",
       "reason": "General AI business/internal-tool app builder with no dedicated Games focus (re-add if it launches a games gallery or major jam).",
-      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/blob/main/REJECTED.md"
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/commit/89a3b6a"
     }
   ]
 }
