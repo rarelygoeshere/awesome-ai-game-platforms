@@ -1,0 +1,170 @@
+name: Check Rejected Sites
+
+on:
+  issues:
+    types: [opened, edited]
+  pull_request:
+    types: [opened, edited, synchronize]
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+
+jobs:
+  check-rejected:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Check submission URLs against rejected.json
+        id: check
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          PR_BODY: ${{ github.event.pull_request.body }}
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'EOF'
+          import json, os, re, subprocess
+          from urllib.parse import urlparse
+
+          def norm_host(url):
+              p = urlparse(url)
+              host = (p.netloc or "").lower()
+              if host.startswith("www."):
+                  host = host[4:]
+              return host
+
+          def norm_full(url):
+              p = urlparse(url)
+              host = norm_host(url)
+              path = (p.path or "").rstrip("/").lower()
+              return f"{host}{path}"
+
+          text = "\n".join([
+              os.environ.get("ISSUE_TITLE", ""),
+              os.environ.get("ISSUE_BODY", ""),
+              os.environ.get("PR_TITLE", ""),
+              os.environ.get("PR_BODY", ""),
+          ])
+
+          # For pull requests, also check added lines in the PR diff
+          if os.environ.get("EVENT_NAME") == "pull_request" and os.environ.get("PR_NUMBER"):
+              try:
+                  diff = subprocess.check_output(
+                      ["gh", "pr", "diff", os.environ["PR_NUMBER"], "--repo", os.environ["REPO"]],
+                      text=True,
+                      stderr=subprocess.DEVNULL,
+                  )
+                  added_lines = [line[1:] for line in diff.splitlines() if line.startswith("+") and not line.startswith("+++")]
+                  text += "\n" + "\n".join(added_lines)
+              except Exception:
+                  pass
+
+          found_urls = re.findall(r"https?://[^\s\)\]>\"'`]+", text)
+          found_urls = [u.rstrip(".,;:!") for u in found_urls]
+
+          with open("rejected.json", encoding="utf-8") as f:
+              data = json.load(f)
+
+          matches = []
+          seen = set()
+
+          for entry in data.get("rejected", []):
+              eid = entry["id"]
+              r_url = entry["url"]
+              r_host = norm_host(r_url)
+              r_full = norm_full(r_url)
+              scope = entry.get("match_scope", "domain")
+
+              for u in found_urls:
+                  u_host = norm_host(u)
+                  u_full = norm_full(u)
+                  is_match = False
+                  if scope == "section":
+                      # Match if the exact URL is mentioned
+                      is_match = (u_full == r_full) or (u_host == r_host and u_full.startswith(r_full))
+                  else:
+                      is_match = (u_host == r_host) or u_host.endswith("." + r_host)
+                  if is_match and eid not in seen:
+                      seen.add(eid)
+                      matches.append(entry)
+
+          with open("rejected_matches.json", "w", encoding="utf-8") as f:
+              json.dump(matches, f, indent=2)
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+              out.write(f"has_matches={'true' if matches else 'false'}\n")
+          print(f"Found {len(matches)} rejected site match(es).")
+          EOF
+
+      - name: Comment on issue or PR if a rejected site matches
+        if: steps.check.outputs.has_matches == 'true'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const matches = JSON.parse(fs.readFileSync('rejected_matches.json', 'utf8'));
+            const item = context.payload.issue || context.payload.pull_request;
+            const author = item.user.login;
+
+            const marker = '<!-- rejected-site-check -->';
+            const rows = matches.map(m =>
+              `- **${m.name}** (${m.url})\n` +
+              `  - **Date rejected:** ${m.rejected_at}\n` +
+              `  - **Reason:** ${m.reason}\n` +
+              `  - **Details / reference:** ${m.reference}`
+            ).join('\n');
+
+            const body = [
+              marker,
+              `Hey @${author}! Thanks for the submission.`,
+              '',
+              'Heads up — one or more links in this submission are already on our [Rejected Sites](https://github.com/' +
+                context.repo.owner + '/' + context.repo.repo + '/blob/main/REJECTED.md) list:',
+              '',
+              rows,
+              '',
+              '**You can still continue!** If this site has improved or changed significantly since it was rejected, please reply here explaining **what changed and why it should be added now**, and a maintainer will manually review it.'
+            ].join('\n');
+
+            const comments = await github.rest.issues.listComments({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: item.number,
+            });
+            const existing = comments.data.find(c => c.body && c.body.includes(marker));
+
+            if (existing) {
+              await github.rest.issues.updateComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                comment_id: existing.id,
+                body,
+              });
+            } else {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: item.number,
+                body,
+              });
+            }
+
+            try {
+              await github.rest.issues.addLabels({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: item.number,
+                labels: ['previously-rejected'],
+              });
+            } catch (err) {
+              console.log('Could not add label:', err.message);
+            }

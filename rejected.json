@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "last_updated": "2026-12-23",
+  "rejected": [
+    {
+      "id": "astrocade-directory",
+      "name": "Astrocade",
+      "url": "https://www.astrocade.com/",
+      "match_scope": "section",
+      "section": "Find Games (Directories & Jams)",
+      "rejected_at": "2026-12-23",
+      "reason": "Lots of low-effort/slop games in the directory (Astrocade is still kept as an AI studio under Make Games).",
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/blob/main/REJECTED.md"
+    },
+    {
+      "id": "vibecode-game",
+      "name": "Vibecode.game",
+      "url": "https://vibecode.game/vibe-coded-games",
+      "match_scope": "domain",
+      "section": "Find Games (Directories & Jams)",
+      "rejected_at": "2026-12-23",
+      "reason": "Outdated directory (last updated July 2026).",
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/blob/main/REJECTED.md"
+    },
+    {
+      "id": "ai-built-games",
+      "name": "AI Built Games",
+      "url": "https://aibuiltgames.com/",
+      "match_scope": "domain",
+      "section": "Find Games (Directories & Jams)",
+      "rejected_at": "2026-12-23",
+      "reason": "Too many low-effort/slop games.",
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/blob/main/REJECTED.md"
+    },
+    {
+      "id": "vibegames-io",
+      "name": "VibeGames.io",
+      "url": "https://vibegames.io/",
+      "match_scope": "domain",
+      "section": "Find Games (Directories & Jams)",
+      "rejected_at": "2026-12-23",
+      "reason": "Too many low-effort/slop games.",
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/blob/main/REJECTED.md"
+    },
+    {
+      "id": "vibegame-shop",
+      "name": "VibeGame.shop",
+      "url": "https://vibegame.shop/",
+      "match_scope": "domain",
+      "section": "Find Games (Directories & Jams)",
+      "rejected_at": "2026-12-23",
+      "reason": "Small library; most games are already listed on better sites.",
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/blob/main/REJECTED.md"
+    }
+  ]
+}

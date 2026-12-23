@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "repository": "https://github.com/rarelygoeshere/awesome-ai-game-platforms",
   "platforms": [
     {
@@ -265,6 +265,19 @@
       "summary": "Hand-checked directory of 130+ AI-coded browser games tracking tool/engine provenance, Vibe Jam winners, and MCP discovery."
     },
     {
+      "id": "neon-gamewall",
+      "name": "Neon Gamewall",
+      "url": "https://neongamewall.com/",
+      "tier": "primary",
+      "archetype": "directory-jam-hub",
+      "creation_mode": "external-agents",
+      "tech_stack": ["HTML5", "WebGL", "Three.js"],
+      "mcp_support": false,
+      "mcp_endpoint": null,
+      "monetization": ["free-editorial"],
+      "summary": "Curated front page of 310+ free browser games (indie, AI-made, and classic ports) with editor reviews, star ratings, gaming news, and regular link checks."
+    },
+    {
       "id": "patch",
       "name": "Patch",
       "url": "https://patch.gg/",
@@ -292,19 +305,6 @@
       "summary": "Ranked toplist of 730+ AI games across web, mobile, and PC with monthly vote resets and Vibe-Coded vs. AI-Assisted tags."
     },
     {
-      "id": "vibe1up",
-      "name": "Vibe1Up",
-      "url": "https://vibe1up.com/",
-      "tier": "primary",
-      "archetype": "directory-jam-hub",
-      "creation_mode": "external-agents",
-      "tech_stack": ["HTML5", "WebGL", "Three.js"],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": ["free-editorial"],
-      "summary": "Curated catalog of 1,200+ AI browser games with daily automated link verification, Wayback backups, and remixable 'Starter recipes'."
-    },
-    {
       "id": "tslop-games",
       "name": "TSlop Games",
       "url": "https://games.tslop.org/",
@@ -319,56 +319,17 @@
       "summary": "Retro-styled arcade collection of free AI-built browser and desktop games by Theo (t3.gg), featuring Slopqwop, Slopwater, Slopwater (Opus 5.6 Edition), Bellmore, and Bellmanor."
     },
     {
-      "id": "vibecode-game",
-      "name": "Vibecode.game",
-      "url": "https://vibecode.game/vibe-coded-games",
+      "id": "vibe1up",
+      "name": "Vibe1Up",
+      "url": "https://vibe1up.com/",
       "tier": "primary",
       "archetype": "directory-jam-hub",
       "creation_mode": "external-agents",
-      "tech_stack": ["HTML5", "Phaser", "PixiJS", "Three.js", "Godot", "Unity WebGL"],
+      "tech_stack": ["HTML5", "WebGL", "Three.js"],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["sponsored-jams"],
-      "summary": "YGG-operated directory and sponsored jam hub filtering AI games by coding tool, engine, genre, and event."
-    },
-    {
-      "id": "ai-built-games",
-      "name": "AI Built Games",
-      "url": "https://aibuiltgames.com/",
-      "tier": "primary",
-      "archetype": "directory-jam-hub",
-      "creation_mode": "external-agents",
-      "tech_stack": ["HTML5", "Web"],
-      "mcp_support": true,
-      "mcp_endpoint": null,
-      "monetization": ["paid-featured-slots", "sponsorships"],
-      "summary": "Directory of 260+ free browser games built with Claude, GPT, and Grok featuring upvotes, Games API, MCP, and llms.txt."
-    },
-    {
-      "id": "vibegames-io",
-      "name": "VibeGames.io",
-      "url": "https://vibegames.io/",
-      "tier": "primary",
-      "archetype": "directory-jam-hub",
-      "creation_mode": "external-agents",
-      "tech_stack": ["HTML5", "Three.js", "WebGL"],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": ["free-directory"],
-      "summary": "Category-indexed directory of early and ongoing vibe-coded browser games spanning simulators, FPS, open-world, and 3D runners."
-    },
-    {
-      "id": "vibegame-shop",
-      "name": "VibeGame.shop",
-      "url": "https://vibegame.shop/",
-      "tier": "primary",
-      "archetype": "directory-jam-hub",
-      "creation_mode": "external-agents",
-      "tech_stack": ["HTML5", "Web", "iOS"],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": ["free-directory"],
-      "summary": "Handpicked directory of vibe-coded and indie browser games featuring gameplay, AI tool credits, prompts, and build logs."
+      "monetization": ["free-editorial"],
+      "summary": "Curated catalog of 1,200+ AI browser games with daily automated link verification, Wayback backups, and remixable 'Starter recipes'."
     },
     {
       "id": "cursor-vibe-jam",
@@ -408,6 +369,19 @@
       "mcp_endpoint": null,
       "monetization": ["freemium"],
       "summary": "General prompt-to-web playground for games, episodes, and memes with massive social remixing and multiplayer game feeds."
+    },
+    {
+      "id": "tripo3d-gallery",
+      "name": "Tripo 3D Gallery",
+      "url": "https://www.tripo3d.ai/3d-ai-slop/gallery",
+      "tier": "secondary",
+      "archetype": "general-ai-3d-showcase",
+      "creation_mode": "external-agents",
+      "tech_stack": ["Three.js", "WebGL", "3D Models", "Video"],
+      "mcp_support": false,
+      "mcp_endpoint": null,
+      "monetization": ["free-showcase"],
+      "summary": "Tripo 3D community gallery showcasing 1,800+ AI-generated 3D games, animations, scenes, and models (180+ playable in-browser, 100+ with prompts)."
     },
     {
       "id": "builtbyvibe",

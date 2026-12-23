@@ -4,6 +4,7 @@ A simple list of platforms to **make, host, and find** AI-built games.
 
 - **Agents & scripts:** Read [`llms.txt`](llms.txt) or [`platforms.json`](platforms.json).
 - **Want to add a site?** Open an [issue](https://github.com/rarelygoeshere/awesome-ai-game-platforms/issues/new?template=submit-platform.yml) or a pull request.
+- **Rejected sites:** Low-quality or outdated sites are moved to [`REJECTED.md`](REJECTED.md) with the date and reason. If a rejected site improves, you can still suggest it again and explain what changed.
 
 ## Contents
 
@@ -53,15 +54,11 @@ Sites that list, rank, or host jams for AI-built browser games.
 - **[ThreeJS.cc](https://threejs.cc/en/)** — 1,400+ Three.js games, WebGL demos, and open-source projects.
 - **[VibeGamer](https://vibegamer.io/)** — AI browser games hunted from X with live charts.
 - **[Zadely](https://zadely.com/)** — 130+ free AI browser games with tool credits.
+- **[Neon Gamewall](https://neongamewall.com/)** — 310+ handpicked browser games with editor reviews and checks.
 - **[Patch](https://patch.gg/)** — Play free browser games, or build and publish via MCP (`patch.gg/api/mcp`) with open assets.
 - **[VibeTopList](https://vibetoplist.com/)** — Monthly-voted toplist of AI-built indie games.
-- **[Vibe1Up](https://vibe1up.com/)** — 1,200+ AI browser games with starter prompt recipes.
-- **[Astrocade](https://www.astrocade.com/)** — Play free creator-made browser games, or make your own.
 - **[TSlop Games](https://games.tslop.org/)** — Free AI-built browser and desktop games by [Theo](https://www.youtube.com/@theo) (Slopqwop, Slopwater & more).
-- **[Vibecode.game](https://vibecode.game/vibe-coded-games)** — AI game list with tool filters and community scores.
-- **[AI Built Games](https://aibuiltgames.com/)** — 260+ free browser games coded with AI tools.
-- **[VibeGames.io](https://vibegames.io/)** — Simple directory of vibe-coded browser games to play.
-- **[VibeGame.shop](https://vibegame.shop/)** — Handpicked AI browser games with prompts and build logs.
+- **[Vibe1Up](https://vibe1up.com/)** — 1,200+ AI browser games with starter prompt recipes.
 - **[Cursor Vibe Jam](https://vibejam.com/)** — Annual AI game jam with 900+ games and $50K+ prizes.
 
 ---
@@ -72,6 +69,7 @@ Broad AI builders or indie stores that include a small AI game section.
 
 - **[Foundplay](https://foundplay.io/)** — Browser game list with AI game collections (`foundplay.io/mcp`).
 - **[Websim](https://websim.com/)** — Create and remix browser games, worlds, and multiplayer feeds.
+- **[Tripo 3D Gallery](https://www.tripo3d.ai/3d-ai-slop/gallery)** — 1,800+ AI 3D demos and games (180+ playable, prompts).
 - **[BuiltByVibe](https://builtbyvibe.dev/)** — AI app directory with a Games filter.
 - **[itch.io](https://itch.io/games/tag-vibe-coding)** — Indie game store with a `vibe-coding` tag.
 - **[Poki.ai](https://poki.ai/)** — Daily AI mods of Poki web games.
