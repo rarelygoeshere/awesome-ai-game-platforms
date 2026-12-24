@@ -86,48 +86,38 @@ Online forums, chat servers, and groups for AI game builders and vibe coders.
 - **[r/vibecoding](https://www.reddit.com/r/vibecoding/)** — Vibe coding demos, including browser games.
 - **[r/VibeCodeDevs](https://www.reddit.com/r/VibeCodeDevs/)** — Share vibe-coded apps and games.
 - **[r/ClaudeCode](https://www.reddit.com/r/ClaudeCode/)** — Building projects with Claude Code.
-- **[r/ClaudeAI](https://www.reddit.com/r/ClaudeAI/)** — Claude and Claude Code discussions.
-- **[r/cursor](https://www.reddit.com/r/cursor/)** — Building projects with Cursor.
-- **[r/ChatGPTCoding](https://www.reddit.com/r/ChatGPTCoding/)** — AI coding tools and workflows.
-- **[r/replit](https://www.reddit.com/r/replit/)** — Apps and games made with Replit.
-- **[r/WebGames](https://www.reddit.com/r/WebGames/)** — Browser games, including AI-built ones.
 
 ### Discord Servers (AI Game Dev & Platforms)
 
 *Note: Random Discord invite codes sometimes expire — if a link breaks, check the platform's site or subreddit.*
 
 - **[AI Game Dev (`r/aigamedev`)](https://discord.com/invite/6yrzsDJVGp)** — Builders and feedback for `r/aigamedev`.
-- **[Rosebud AI Discord](https://discord.com/invite/rosebud-ai)** — Rosebud community with weekly $1K game jams.
 - **[Astrocade Discord](https://discord.gg/Astrocade)** — Astrocade creators and players.
-- **[Remix Discord](https://discord.gg/remix-gg)** — Remix game makers.
-- **[Summer Engine Discord](https://discord.gg/summerengine)** — Summer Engine users and weekly jams.
+- **[Oryn Discord](https://discord.com/invite/oryn)** — Oryn game builders and players (33K+ members).
 - **[Verse8 Discord](https://discord.gg/verse8-official)** — Verse8 creators and IP game contests.
+- **[Rosebud AI Discord](https://discord.com/invite/rosebud-ai)** — Rosebud community with weekly $1K game jams.
+- **[Remix Discord](https://discord.gg/remix-gg)** — Remix game makers.
+- **[Tesana Discord](https://discord.com/invite/tesana-create-ai-games-1433639113080311962)** — Tesana creators and playable releases.
+- **[OpenGame Discord](https://discord.gg/9uUjSAQe2W)** — OpenGame builders, showcases, and jams.
+- **[Summer Engine Discord](https://discord.gg/summerengine)** — Summer Engine users and weekly jams.
 - **[CodeWisp Discord](https://discord.com/invite/q4s6bfCbYX)** — CodeWisp game makers.
 
 ### Discord Servers (Vibe Coding & AI Tools)
 
-- **[Cursor Discord](https://discord.gg/cursor)** — Cursor AI coding community.
-- **[Claude Developers](https://discord.com/invite/anthropic)** — Anthropic developer community.
-- **[r/vibecoding Discord](https://discord.com/invite/vibecoding)** — Community for `r/vibecoding` and VibeJam events.
-- **[r/VibeCodeDevs Discord](https://discord.gg/t7SD4ThKuE)** — Now Breadcrumbs; vibe-coded demos and agentic AI chat.
 - **[BridgeMind Discord](https://discord.gg/bridgemind)** — Share vibe-coded builds and agent tips.
-- **[Latent Space Discord](https://discord.gg/xJJMRaWCRt)** — AI engineer and vibe coder chat.
-- **[Replit Discord](https://discord.gg/replit)** — Replit builder community.
+- **[r/vibecoding Discord](https://discord.com/invite/vibecoding)** — Community for `r/vibecoding` and VibeJam events.
 
 ### X Communities & Facebook
 
 - **[Vibe Coding (X Community)](https://x.com/i/communities/1898129646782497027)** — Main X group linked from `r/vibecoding`.
-- **[Vibe Coding Multiplayer Kit (X Community)](https://x.com/i/communities/1925184965865512982)** — Building an open 2D multiplayer vibe-coded game.
-- **[AWS Global Vibe Hackathon (X Community)](https://x.com/i/communities/1970990073026953397)** — Global AI coding competitions.
 - **[Vibe Coding AI (Facebook Group)](https://www.facebook.com/groups/vibecodingai)** — Share vibe-coded games and apps.
-- **[VibeCoders AI (Facebook Group)](https://www.facebook.com/groups/vibecodersai)** — Share `#vibecoders` and `#buildinpublic` projects.
 
 ### Companion GitHub Lists
 
+- **[awesome-vibe-coding (filipecalegario)](https://github.com/filipecalegario/awesome-vibe-coding)** — Popular general vibe-coding reference list (5.5K+ stars).
 - **[awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2)** — 300+ live games, 3D worlds, and demos built with Claude Fable 5.2 (checked links + GIF previews).
-- **[awesome-vibe-coding-websites](https://github.com/liyupi/awesome-vibe-coding-websites)** — Prompt templates and 3D game demos by 17 AI models.
 - **[awesome-gpt-6-astra](https://github.com/MartinDelophy/awesome-gpt-6-astra)** — Curated GPT-6 Astra games with source code, demos, and prompts.
-- **[awesome-opus-5.5-video](https://github.com/zhuyansen/awesome-opus-5.5-video)** — Games, 3D scenes, and videos made with Claude Opus 5.5, with prompts and sources.
-- **[awesome-gpt-6.3-astra-games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games)** — 400+ playable AI browser games and 200+ prompts (mostly Chinese).
-- **[awesome-vibecoding (roboco-io)](https://github.com/roboco-io/awesome-vibecoding)** — General vibe coding tools and guides.
+- **[awesome-gpt-6.3-astra-games (momozi1996)](https://github.com/momozi1996/awesome-gpt-6.3-astra-games)** — 400+ playable AI browser games and 200+ prompts (mostly Chinese).
 - **[awesome-ai-built-games](https://github.com/lappemic/awesome-ai-built-games)** — Playable browser games built with AI agents.
+- **[frontier-games](https://github.com/theolundqvist/frontier-games)** — Curated games and demos made with frontier AI models.
+- **[awesome-gpt-6.3-astra-games (JackChen-me)](https://github.com/JackChen-me/awesome-gpt-6.3-astra-games)** — Playable GPT-6.3 Astra browser games with prompts (EN/ZH/JA).

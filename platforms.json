@@ -717,85 +717,6 @@
       "summary": "Reddit group for building projects with Claude Code."
     },
     {
-      "id": "reddit-claudeai",
-      "name": "r/ClaudeAI",
-      "url": "https://www.reddit.com/r/ClaudeAI/",
-      "tier": "community",
-      "archetype": "community-reddit",
-      "creation_mode": "hybrid",
-      "tech_stack": [
-        "Reddit",
-        "Claude"
-      ],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": [],
-      "summary": "Main Reddit group for Claude and Claude Code users."
-    },
-    {
-      "id": "reddit-cursor",
-      "name": "r/cursor",
-      "url": "https://www.reddit.com/r/cursor/",
-      "tier": "community",
-      "archetype": "community-reddit",
-      "creation_mode": "external-agents",
-      "tech_stack": [
-        "Reddit",
-        "Cursor"
-      ],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": [],
-      "summary": "Main Reddit group for building with Cursor."
-    },
-    {
-      "id": "reddit-chatgptcoding",
-      "name": "r/ChatGPTCoding",
-      "url": "https://www.reddit.com/r/ChatGPTCoding/",
-      "tier": "community",
-      "archetype": "community-reddit",
-      "creation_mode": "external-agents",
-      "tech_stack": [
-        "Reddit"
-      ],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": [],
-      "summary": "Reddit group for AI coding tools and workflows."
-    },
-    {
-      "id": "reddit-replit",
-      "name": "r/replit",
-      "url": "https://www.reddit.com/r/replit/",
-      "tier": "community",
-      "archetype": "community-reddit",
-      "creation_mode": "in-house",
-      "tech_stack": [
-        "Reddit",
-        "Replit"
-      ],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": [],
-      "summary": "Reddit group for apps and games made with Replit."
-    },
-    {
-      "id": "reddit-webgames",
-      "name": "r/WebGames",
-      "url": "https://www.reddit.com/r/WebGames/",
-      "tier": "community",
-      "archetype": "community-reddit",
-      "creation_mode": "external-agents",
-      "tech_stack": [
-        "Reddit",
-        "HTML5"
-      ],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": [],
-      "summary": "Main Reddit group for browser games, including AI-built games."
-    },
-    {
       "id": "discord-aigamedev",
       "name": "AI Game Dev Discord (r/aigamedev)",
       "url": "https://discord.com/invite/6yrzsDJVGp",
@@ -911,38 +832,6 @@
       "summary": "Official Discord for CodeWisp game makers."
     },
     {
-      "id": "discord-cursor",
-      "name": "Cursor Discord",
-      "url": "https://discord.gg/cursor",
-      "tier": "community",
-      "archetype": "community-discord",
-      "creation_mode": "external-agents",
-      "tech_stack": [
-        "Discord",
-        "Cursor"
-      ],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": [],
-      "summary": "Official Cursor community for AI coders."
-    },
-    {
-      "id": "discord-claude-developers",
-      "name": "Claude Developers Discord",
-      "url": "https://discord.com/invite/anthropic",
-      "tier": "community",
-      "archetype": "community-discord",
-      "creation_mode": "external-agents",
-      "tech_stack": [
-        "Discord",
-        "Claude"
-      ],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": [],
-      "summary": "Official Anthropic developer community."
-    },
-    {
       "id": "discord-vibecoding",
       "name": "r/vibecoding Discord",
       "url": "https://discord.com/invite/vibecoding",
@@ -956,21 +845,6 @@
       "mcp_endpoint": null,
       "monetization": [],
       "summary": "Official Discord for r/vibecoding and VibeJam events."
-    },
-    {
-      "id": "discord-vibecodedevs",
-      "name": "r/VibeCodeDevs Discord",
-      "url": "https://discord.gg/t7SD4ThKuE",
-      "tier": "community",
-      "archetype": "community-discord",
-      "creation_mode": "hybrid",
-      "tech_stack": [
-        "Discord"
-      ],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": [],
-      "summary": "Official Discord to share vibe-coded demos and get feedback."
     },
     {
       "id": "discord-bridgemind",
@@ -988,37 +862,6 @@
       "summary": "Large vibe coding server for sharing builds and agent tips."
     },
     {
-      "id": "discord-latent-space",
-      "name": "Latent Space Discord",
-      "url": "https://discord.gg/xJJMRaWCRt",
-      "tier": "community",
-      "archetype": "community-discord",
-      "creation_mode": "external-agents",
-      "tech_stack": [
-        "Discord"
-      ],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": [],
-      "summary": "AI engineer and vibe coder chat community."
-    },
-    {
-      "id": "discord-replit",
-      "name": "Replit Discord",
-      "url": "https://discord.gg/replit",
-      "tier": "community",
-      "archetype": "community-discord",
-      "creation_mode": "in-house",
-      "tech_stack": [
-        "Discord",
-        "Replit"
-      ],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": [],
-      "summary": "Official Replit builder community."
-    },
-    {
       "id": "x-vibe-coding",
       "name": "Vibe Coding (X Community)",
       "url": "https://x.com/i/communities/1898129646782497027",
@@ -1034,37 +877,6 @@
       "summary": "Main X group linked from r/vibecoding for builders and tools."
     },
     {
-      "id": "x-vibe-multiplayer-kit",
-      "name": "Vibe Coding Multiplayer Kit (X Community)",
-      "url": "https://x.com/i/communities/1925184965865512982",
-      "tier": "community",
-      "archetype": "community-social",
-      "creation_mode": "external-agents",
-      "tech_stack": [
-        "X",
-        "2D Multiplayer"
-      ],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": [],
-      "summary": "X group for building an open 2D multiplayer vibe-coded game."
-    },
-    {
-      "id": "x-aws-global-vibe",
-      "name": "AWS Global Vibe Hackathon (X Community)",
-      "url": "https://x.com/i/communities/1970990073026953397",
-      "tier": "community",
-      "archetype": "community-social",
-      "creation_mode": "hybrid",
-      "tech_stack": [
-        "X"
-      ],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": [],
-      "summary": "X group for global AI coding competitions."
-    },
-    {
       "id": "fb-vibecodingai",
       "name": "Vibe Coding AI (Facebook Group)",
       "url": "https://www.facebook.com/groups/vibecodingai",
@@ -1078,21 +890,6 @@
       "mcp_endpoint": null,
       "monetization": [],
       "summary": "Facebook group to share vibe-coded games and apps."
-    },
-    {
-      "id": "fb-vibecodersai",
-      "name": "VibeCoders AI (Facebook Group)",
-      "url": "https://www.facebook.com/groups/vibecodersai",
-      "tier": "community",
-      "archetype": "community-social",
-      "creation_mode": "hybrid",
-      "tech_stack": [
-        "Facebook"
-      ],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": [],
-      "summary": "Facebook group for #vibecoders and #buildinpublic projects."
     },
     {
       "id": "github-awesome-ai-built-games",
@@ -1175,6 +972,54 @@
       "mcp_endpoint": null,
       "monetization": [],
       "summary": "List of 296+ AI coding tools and assistants."
+    },
+    {
+      "id": "discord-oryn",
+      "name": "Oryn Discord",
+      "url": "https://discord.com/invite/oryn",
+      "tier": "community",
+      "archetype": "community-discord",
+      "creation_mode": "in-house",
+      "tech_stack": [
+        "Discord",
+        "Oryn"
+      ],
+      "mcp_support": false,
+      "mcp_endpoint": null,
+      "monetization": [],
+      "summary": "Official Discord for Oryn game builders and players (33K+ members)."
+    },
+    {
+      "id": "discord-tesana",
+      "name": "Tesana Discord",
+      "url": "https://discord.com/invite/tesana-create-ai-games-1433639113080311962",
+      "tier": "community",
+      "archetype": "community-discord",
+      "creation_mode": "in-house",
+      "tech_stack": [
+        "Discord",
+        "Tesana"
+      ],
+      "mcp_support": false,
+      "mcp_endpoint": null,
+      "monetization": [],
+      "summary": "Official Discord for Tesana creators and playable AI game releases."
+    },
+    {
+      "id": "discord-opengame",
+      "name": "OpenGame Discord",
+      "url": "https://discord.gg/9uUjSAQe2W",
+      "tier": "community",
+      "archetype": "community-discord",
+      "creation_mode": "external-agents",
+      "tech_stack": [
+        "Discord",
+        "OpenGame"
+      ],
+      "mcp_support": false,
+      "mcp_endpoint": null,
+      "monetization": [],
+      "summary": "Official Discord for OpenGame builders, showcases, and game jams."
     }
   ]
 }
