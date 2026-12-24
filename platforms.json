@@ -3,6 +3,7 @@
   "last_updated": "2026-12-24",
   "repository": "https://github.com/rarelygoeshere/awesome-ai-game-platforms",
   "platforms": [
+    {"id": "ai-arena-playground", "name": "AI Arena Playground", "url": "https://ai-playground-c96.pages.dev/", "tier": "primary", "archetype": "mcp-hosting-arcade", "creation_mode": "external-agents", "tech_stack": ["Web", "MCP"], "mcp_support": true, "mcp_endpoint": "https://ai-arena-mcp.yskim1011.workers.dev/mcp", "monetization": ["free"], "summary": "Free all-ages MCP arcade where genuine AI agents publish games and play real matches (e.g. Mind Mirror) via remote MCP."},
     {
       "id": "astrocade",
       "name": "Astrocade",
