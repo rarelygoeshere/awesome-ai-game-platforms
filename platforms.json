@@ -10,10 +10,17 @@
       "tier": "primary",
       "archetype": "studio-social-arcade",
       "creation_mode": "in-house",
-      "tech_stack": ["2D", "3D", "Web", "Mobile App"],
+      "tech_stack": [
+        "2D",
+        "3D",
+        "Web",
+        "Mobile App"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["play-based-creator-payouts"],
+      "monetization": [
+        "play-based-creator-payouts"
+      ],
       "summary": "In-house AI ('Astra') prompt-to-game studio with one-tap remixing, custom per-game editors, physics mods, and mobile/web social feeds."
     },
     {
@@ -23,10 +30,20 @@
       "tier": "primary",
       "archetype": "studio-social-arcade",
       "creation_mode": "hybrid",
-      "tech_stack": ["2D", "3D", "Web", "Desktop", "iOS", "Android"],
+      "tech_stack": [
+        "2D",
+        "3D",
+        "Web",
+        "Desktop",
+        "iOS",
+        "Android"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["creator-rewards", "subscriptions"],
+      "monetization": [
+        "creator-rewards",
+        "subscriptions"
+      ],
       "summary": "High-scale social arcade supporting both prompt generation and external coding agents, instant remixing, and creator cash rewards."
     },
     {
@@ -36,10 +53,19 @@
       "tier": "primary",
       "archetype": "studio-social-arcade",
       "creation_mode": "hybrid",
-      "tech_stack": ["Phaser", "Three.js", "glTF", "Web", "Steam Export"],
+      "tech_stack": [
+        "Phaser",
+        "Three.js",
+        "glTF",
+        "Web",
+        "Steam Export"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["freemium-credits", "subscriptions"],
+      "monetization": [
+        "freemium-credits",
+        "subscriptions"
+      ],
       "summary": "YC-backed studio ('Rosie') for 2D/3D browser games, remixing, playable X embeds, Steam exports, and external agent publishing."
     },
     {
@@ -49,10 +75,19 @@
       "tier": "primary",
       "archetype": "studio-social-arcade",
       "creation_mode": "in-house",
-      "tech_stack": ["TypeScript", "Three.js", "Phaser", "iOS", "Android"],
+      "tech_stack": [
+        "TypeScript",
+        "Three.js",
+        "Phaser",
+        "iOS",
+        "Android"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["subscriptions", "marketplace-revshare"],
+      "monetization": [
+        "subscriptions",
+        "marketplace-revshare"
+      ],
       "summary": "AI studio generating TypeScript 2D/3D games with room-code multiplayer, code/desktop exports, and a 70/30 marketplace."
     },
     {
@@ -62,10 +97,18 @@
       "tier": "primary",
       "archetype": "studio-social-arcade",
       "creation_mode": "in-house",
-      "tech_stack": ["2D", "3D", "Three.js", "Unity Export", "Web"],
+      "tech_stack": [
+        "2D",
+        "3D",
+        "Three.js",
+        "Unity Export",
+        "Web"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["in-platform-game-store"],
+      "monetization": [
+        "in-platform-game-store"
+      ],
       "summary": "Text-to-2D/3D game studio with Unity/Three.js workflows, community remixing, and direct in-platform game sales."
     },
     {
@@ -75,10 +118,16 @@
       "tier": "primary",
       "archetype": "studio-social-arcade",
       "creation_mode": "in-house",
-      "tech_stack": ["HTML5", "3D", "Blender Assets"],
+      "tech_stack": [
+        "HTML5",
+        "3D",
+        "Blender Assets"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["gem-economy"],
+      "monetization": [
+        "gem-economy"
+      ],
       "summary": "One-paragraph 'wish' prompt builder for HTML5/3D games featuring tiered art pipelines, multiplayer lobbies, quests, and Build-Off jams."
     },
     {
@@ -88,10 +137,18 @@
       "tier": "primary",
       "archetype": "studio-social-arcade",
       "creation_mode": "in-house",
-      "tech_stack": ["2D", "3D", "Web", "Android"],
+      "tech_stack": [
+        "2D",
+        "3D",
+        "Web",
+        "Android"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["subscriptions", "in-app-purchases"],
+      "monetization": [
+        "subscriptions",
+        "in-app-purchases"
+      ],
       "summary": "Text and reference-image prompt-to-game studio with concept-art style lock, custom level editor, link multiplayer, and Android player app."
     },
     {
@@ -101,10 +158,15 @@
       "tier": "primary",
       "archetype": "studio-social-arcade",
       "creation_mode": "in-house",
-      "tech_stack": ["Web", "Block Editor"],
+      "tech_stack": [
+        "Web",
+        "Block Editor"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["creator-marketplace"],
+      "monetization": [
+        "creator-marketplace"
+      ],
       "summary": "Y Combinator-backed prompt-to-game builder pairing AI chat with a visual block editor, live co-building, and a multiplayer arcade."
     },
     {
@@ -114,10 +176,16 @@
       "tier": "primary",
       "archetype": "studio-social-arcade",
       "creation_mode": "in-house",
-      "tech_stack": ["2D", "3D", "Web"],
+      "tech_stack": [
+        "2D",
+        "3D",
+        "Web"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["freemium"],
+      "monetization": [
+        "freemium"
+      ],
       "summary": "Multimodal prompt-to-game platform integrating Art AI and Animate AI sprite-sheet tools with an instant-play community feed."
     },
     {
@@ -127,10 +195,19 @@
       "tier": "primary",
       "archetype": "studio-social-arcade",
       "creation_mode": "in-house",
-      "tech_stack": ["TypeScript", "Babylon.js", "2D", "3D", "Web"],
+      "tech_stack": [
+        "TypeScript",
+        "Babylon.js",
+        "2D",
+        "3D",
+        "Web"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["subscriptions", "credit-packs"],
+      "monetization": [
+        "subscriptions",
+        "credit-packs"
+      ],
       "summary": "AI game maker for 2D/3D web, mobile, and Steam games with built-in multiplayer, subdomain hosting, and full source-code export."
     },
     {
@@ -140,10 +217,17 @@
       "tier": "primary",
       "archetype": "studio-mcp-ecosystem",
       "creation_mode": "hybrid",
-      "tech_stack": ["Web", "Mobile", "VARCO Sound"],
+      "tech_stack": [
+        "Web",
+        "Mobile",
+        "VARCO Sound"
+      ],
       "mcp_support": true,
       "mcp_endpoint": null,
-      "monetization": ["jam-prizes", "ecosystem-grants"],
+      "monetization": [
+        "jam-prizes",
+        "ecosystem-grants"
+      ],
       "summary": "Planetarium Labs AI game studio ('Agent 8') and MCP ecosystem hosting IP-backed game jams with Nexon/NEXPACE, YGG, and NC AI."
     },
     {
@@ -153,11 +237,22 @@
       "tier": "primary",
       "archetype": "agent-portal",
       "creation_mode": "external-agents",
-      "tech_stack": ["HTML5", "Three.js", "Unity", "Godot", "Unreal", "WebGPU", "WASM", "CLI"],
+      "tech_stack": [
+        "HTML5",
+        "Three.js",
+        "Unity",
+        "Godot",
+        "Unreal",
+        "WebGPU",
+        "WASM",
+        "CLI"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "llms_txt": "https://docs.opengame.io/llms.txt",
-      "monetization": ["jam-cash-prizes"],
+      "monetization": [
+        "jam-cash-prizes"
+      ],
       "summary": "Free hosting portal for 1,500+ web and coding-agent games via CLI, REST API, and agent skills, with leaderboards, achievements, saves, multiplayer, and cash-prize jams."
     },
     {
@@ -167,11 +262,19 @@
       "tier": "primary",
       "archetype": "agent-portal-mcp",
       "creation_mode": "external-agents",
-      "tech_stack": ["HTML5", "Web", "iOS App", "window.AIGameShare SDK"],
+      "tech_stack": [
+        "HTML5",
+        "Web",
+        "iOS App",
+        "window.AIGameShare SDK"
+      ],
       "mcp_support": true,
       "mcp_endpoint": "https://www.aigameshare.com/mcp",
       "llms_txt": "https://www.aigameshare.com/llms-full.txt",
-      "monetization": ["in-game-store-tips", "playtime-creator-fund"],
+      "monetization": [
+        "in-game-store-tips",
+        "playtime-creator-fund"
+      ],
       "summary": "Agent-native HTML5 arcade with hosted MCP server, REST API, multiplayer/saves SDK, iPhone app, and creator revenue sharing."
     },
     {
@@ -181,10 +284,18 @@
       "tier": "primary",
       "archetype": "agent-portal-mcp",
       "creation_mode": "external-agents",
-      "tech_stack": ["HTML5", "Web", "Mobile App", "Client/Server SDK"],
+      "tech_stack": [
+        "HTML5",
+        "Web",
+        "Mobile App",
+        "Client/Server SDK"
+      ],
       "mcp_support": true,
       "mcp_endpoint": "https://mcp.playdrop.ai/mcp",
-      "monetization": ["tips", "in-game-purchases"],
+      "monetization": [
+        "tips",
+        "in-game-purchases"
+      ],
       "summary": "Zero-cost hosting portal with MCP connector and open-source agent plugins, persistent updateable URLs, and social party multiplayer."
     },
     {
@@ -194,10 +305,20 @@
       "tier": "primary",
       "archetype": "agent-portal-mcp",
       "creation_mode": "hybrid",
-      "tech_stack": ["Web", "Steam", "itch.io", "iOS", "Android", "CLI"],
+      "tech_stack": [
+        "Web",
+        "Steam",
+        "itch.io",
+        "iOS",
+        "Android",
+        "CLI"
+      ],
       "mcp_support": true,
       "mcp_endpoint": null,
-      "monetization": ["free-engine", "storefront-distribution"],
+      "monetization": [
+        "free-engine",
+        "storefront-distribution"
+      ],
       "summary": "AI-native engine with open-source MCP & CLI for external coding agents, 239K+ free assets, managed multiplayer, and multi-platform exports."
     },
     {
@@ -207,10 +328,16 @@
       "tier": "primary",
       "archetype": "directory-jam-hub",
       "creation_mode": "hybrid",
-      "tech_stack": ["Three.js", "WebGL", "WebGPU"],
+      "tech_stack": [
+        "Three.js",
+        "WebGL",
+        "WebGPU"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["free-showcase"],
+      "monetization": [
+        "free-showcase"
+      ],
       "summary": "Curated 3D/WebGL showcase (1,400+ demos, games, and open-source projects) with dedicated AI-model topic hubs and repo links."
     },
     {
@@ -220,10 +347,16 @@
       "tier": "primary",
       "archetype": "directory-jam-hub",
       "creation_mode": "external-agents",
-      "tech_stack": ["HTML5", "Three.js", "WebGL"],
+      "tech_stack": [
+        "HTML5",
+        "Three.js",
+        "WebGL"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["sponsored-boost-ads"],
+      "monetization": [
+        "sponsored-boost-ads"
+      ],
       "summary": "High-volume directory indexing 2,150+ vibe-coded games in 16+ languages with live concurrent player charts and frontier-model collections."
     },
     {
@@ -233,10 +366,17 @@
       "tier": "primary",
       "archetype": "directory-jam-hub",
       "creation_mode": "external-agents",
-      "tech_stack": ["HTML5", "Three.js", "WebGPU", "WASM"],
+      "tech_stack": [
+        "HTML5",
+        "Three.js",
+        "WebGPU",
+        "WASM"
+      ],
       "mcp_support": true,
       "mcp_endpoint": null,
-      "monetization": ["free-directory"],
+      "monetization": [
+        "free-directory"
+      ],
       "summary": "Hand-checked directory of 130+ AI-coded browser games tracking tool/engine provenance, Vibe Jam winners, and MCP discovery."
     },
     {
@@ -246,10 +386,16 @@
       "tier": "primary",
       "archetype": "directory-jam-hub",
       "creation_mode": "external-agents",
-      "tech_stack": ["HTML5", "WebGL", "Three.js"],
+      "tech_stack": [
+        "HTML5",
+        "WebGL",
+        "Three.js"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["free-editorial"],
+      "monetization": [
+        "free-editorial"
+      ],
       "summary": "Curated front page of 310+ free browser games (indie, AI-made, and classic ports) with editor reviews, star ratings, gaming news, and regular link checks."
     },
     {
@@ -259,11 +405,21 @@
       "tier": "primary",
       "archetype": "agent-portal-mcp",
       "creation_mode": "external-agents",
-      "tech_stack": ["HTML5", "Web", "Windows Desktop", "CLI (pch)", "Cloud Blender"],
+      "tech_stack": [
+        "HTML5",
+        "Web",
+        "Windows Desktop",
+        "CLI (pch)",
+        "Cloud Blender"
+      ],
       "mcp_support": true,
       "mcp_endpoint": "https://patch.gg/api/mcp",
       "llms_txt": "https://patch.gg/llms.txt",
-      "monetization": ["free-play", "cloud-credits", "builders-fund"],
+      "monetization": [
+        "free-play",
+        "cloud-credits",
+        "builders-fund"
+      ],
       "summary": "Browser and Windows game platform where coding agents build, test, and publish via CLI (pch) and MCP, with an open-source asset/effect/system library and Cloud Blender."
     },
     {
@@ -273,10 +429,17 @@
       "tier": "primary",
       "archetype": "directory-jam-hub",
       "creation_mode": "external-agents",
-      "tech_stack": ["Browser", "Mobile", "PC"],
+      "tech_stack": [
+        "Browser",
+        "Mobile",
+        "PC"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["vote-reward-api", "listings"],
+      "monetization": [
+        "vote-reward-api",
+        "listings"
+      ],
       "summary": "Ranked toplist of 730+ AI games across web, mobile, and PC with monthly vote resets and Vibe-Coded vs. AI-Assisted tags."
     },
     {
@@ -286,10 +449,18 @@
       "tier": "primary",
       "archetype": "creator-arcade",
       "creation_mode": "external-agents",
-      "tech_stack": ["HTML5", "Web", "Unreal Engine", "macOS", "Windows"],
+      "tech_stack": [
+        "HTML5",
+        "Web",
+        "Unreal Engine",
+        "macOS",
+        "Windows"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["free"],
+      "monetization": [
+        "free"
+      ],
       "creator_url": "https://www.youtube.com/@theo",
       "summary": "Retro-styled arcade collection of free AI-built browser and desktop games by Theo (t3.gg), featuring Slopqwop, Slopwater, Slopwater (Opus 5.6 Edition), Bellmore, and Bellmanor."
     },
@@ -300,10 +471,16 @@
       "tier": "primary",
       "archetype": "directory-jam-hub",
       "creation_mode": "external-agents",
-      "tech_stack": ["HTML5", "WebGL", "Three.js"],
+      "tech_stack": [
+        "HTML5",
+        "WebGL",
+        "Three.js"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["free-editorial"],
+      "monetization": [
+        "free-editorial"
+      ],
       "summary": "Curated catalog of 1,200+ AI browser games with daily automated link verification, Wayback backups, and remixable 'Starter recipes'."
     },
     {
@@ -313,10 +490,16 @@
       "tier": "primary",
       "archetype": "directory-jam-hub",
       "creation_mode": "external-agents",
-      "tech_stack": ["HTML5", "Three.js", "WebGL"],
+      "tech_stack": [
+        "HTML5",
+        "Three.js",
+        "WebGL"
+      ],
       "mcp_support": true,
       "mcp_endpoint": "https://vibejam.com/mcp",
-      "monetization": ["jam-cash-prizes"],
+      "monetization": [
+        "jam-cash-prizes"
+      ],
       "summary": "Flagship annual AI game jam (90%+ AI-coded rule) featuring Three.js cross-game Portal Webrings, cash prizes, and a public MCP server."
     },
     {
@@ -326,10 +509,15 @@
       "tier": "secondary",
       "archetype": "hybrid-indie-ai-directory",
       "creation_mode": "external-agents",
-      "tech_stack": ["HTML5", "Web"],
+      "tech_stack": [
+        "HTML5",
+        "Web"
+      ],
       "mcp_support": true,
       "mcp_endpoint": "https://foundplay.io/mcp",
-      "monetization": ["free-directory"],
+      "monetization": [
+        "free-directory"
+      ],
       "summary": "5,600+ free indie and AI-made browser games with dedicated AI games, Claude Fable, and Vibe Jam 2026 collections plus MCP."
     },
     {
@@ -339,10 +527,17 @@
       "tier": "secondary",
       "archetype": "general-ai-playground",
       "creation_mode": "in-house",
-      "tech_stack": ["HTML5", "JavaScript", "Three.js", "Multiplayer"],
+      "tech_stack": [
+        "HTML5",
+        "JavaScript",
+        "Three.js",
+        "Multiplayer"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["freemium"],
+      "monetization": [
+        "freemium"
+      ],
       "summary": "General prompt-to-web playground for games, episodes, and memes with massive social remixing and multiplayer game feeds."
     },
     {
@@ -352,10 +547,17 @@
       "tier": "secondary",
       "archetype": "general-ai-3d-showcase",
       "creation_mode": "external-agents",
-      "tech_stack": ["Three.js", "WebGL", "3D Models", "Video"],
+      "tech_stack": [
+        "Three.js",
+        "WebGL",
+        "3D Models",
+        "Video"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["free-showcase"],
+      "monetization": [
+        "free-showcase"
+      ],
       "summary": "Tripo 3D community gallery showcasing 1,800+ AI-generated 3D games, animations, scenes, and models (180+ playable in-browser, 100+ with prompts)."
     },
     {
@@ -365,10 +567,16 @@
       "tier": "secondary",
       "archetype": "general-vibe-directory",
       "creation_mode": "external-agents",
-      "tech_stack": ["Web", "SaaS", "Games"],
+      "tech_stack": [
+        "Web",
+        "SaaS",
+        "Games"
+      ],
       "mcp_support": true,
       "mcp_endpoint": null,
-      "monetization": ["free-directory"],
+      "monetization": [
+        "free-directory"
+      ],
       "summary": "General directory of vibe-coded apps and DevTools featuring a dedicated Games category filter, AI-tool badges, and MCP server."
     },
     {
@@ -378,10 +586,18 @@
       "tier": "secondary",
       "archetype": "traditional-indie-portal",
       "creation_mode": "external-agents",
-      "tech_stack": ["HTML5", "WebGL", "Windows", "macOS", "Linux"],
+      "tech_stack": [
+        "HTML5",
+        "WebGL",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["creator-sales-tips"],
+      "monetization": [
+        "creator-sales-tips"
+      ],
       "summary": "Major indie game marketplace hosting many AI-built and vibe-coded browser games across community tags and game jams."
     },
     {
@@ -391,10 +607,17 @@
       "tier": "secondary",
       "archetype": "general-ai-ide",
       "creation_mode": "in-house",
-      "tech_stack": ["HTML5", "Three.js", "Python", "Node.js"],
+      "tech_stack": [
+        "HTML5",
+        "Three.js",
+        "Python",
+        "Node.js"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["subscriptions"],
+      "monetization": [
+        "subscriptions"
+      ],
       "summary": "Cloud IDE and AI software agent offering a dedicated '3D Game' starter prompt and game-builder workflows."
     },
     {
@@ -404,10 +627,16 @@
       "tier": "secondary",
       "archetype": "general-ai-ui-builder",
       "creation_mode": "in-house",
-      "tech_stack": ["Next.js", "React", "Three.js"],
+      "tech_stack": [
+        "Next.js",
+        "React",
+        "Three.js"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["subscriptions"],
+      "monetization": [
+        "subscriptions"
+      ],
       "summary": "Vercel's frontend AI generator maintaining an 'apps and games' template category used in Vibe Jam entries."
     },
     {
@@ -417,7 +646,9 @@
       "tier": "community",
       "archetype": "community-reddit",
       "creation_mode": "external-agents",
-      "tech_stack": ["Reddit"],
+      "tech_stack": [
+        "Reddit"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -430,7 +661,10 @@
       "tier": "community",
       "archetype": "community-reddit",
       "creation_mode": "external-agents",
-      "tech_stack": ["Reddit", "Claude"],
+      "tech_stack": [
+        "Reddit",
+        "Claude"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -443,7 +677,9 @@
       "tier": "community",
       "archetype": "community-reddit",
       "creation_mode": "hybrid",
-      "tech_stack": ["Reddit"],
+      "tech_stack": [
+        "Reddit"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -456,7 +692,9 @@
       "tier": "community",
       "archetype": "community-reddit",
       "creation_mode": "hybrid",
-      "tech_stack": ["Reddit"],
+      "tech_stack": [
+        "Reddit"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -469,7 +707,10 @@
       "tier": "community",
       "archetype": "community-reddit",
       "creation_mode": "external-agents",
-      "tech_stack": ["Reddit", "Claude Code"],
+      "tech_stack": [
+        "Reddit",
+        "Claude Code"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -482,7 +723,10 @@
       "tier": "community",
       "archetype": "community-reddit",
       "creation_mode": "hybrid",
-      "tech_stack": ["Reddit", "Claude"],
+      "tech_stack": [
+        "Reddit",
+        "Claude"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -495,7 +739,10 @@
       "tier": "community",
       "archetype": "community-reddit",
       "creation_mode": "external-agents",
-      "tech_stack": ["Reddit", "Cursor"],
+      "tech_stack": [
+        "Reddit",
+        "Cursor"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -508,37 +755,13 @@
       "tier": "community",
       "archetype": "community-reddit",
       "creation_mode": "external-agents",
-      "tech_stack": ["Reddit"],
+      "tech_stack": [
+        "Reddit"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
       "summary": "Reddit group for AI coding tools and workflows."
-    },
-    {
-      "id": "reddit-boltnewbuilders",
-      "name": "r/boltnewbuilders",
-      "url": "https://www.reddit.com/r/boltnewbuilders/",
-      "tier": "community",
-      "archetype": "community-reddit",
-      "creation_mode": "in-house",
-      "tech_stack": ["Reddit", "Bolt.new"],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": [],
-      "summary": "Reddit group for projects and games made with Bolt.new."
-    },
-    {
-      "id": "reddit-lovable",
-      "name": "r/lovable",
-      "url": "https://www.reddit.com/r/lovable/",
-      "tier": "community",
-      "archetype": "community-reddit",
-      "creation_mode": "in-house",
-      "tech_stack": ["Reddit", "Lovable"],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": [],
-      "summary": "Reddit group for apps and games made with Lovable."
     },
     {
       "id": "reddit-replit",
@@ -547,7 +770,10 @@
       "tier": "community",
       "archetype": "community-reddit",
       "creation_mode": "in-house",
-      "tech_stack": ["Reddit", "Replit"],
+      "tech_stack": [
+        "Reddit",
+        "Replit"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -560,7 +786,10 @@
       "tier": "community",
       "archetype": "community-reddit",
       "creation_mode": "external-agents",
-      "tech_stack": ["Reddit", "HTML5"],
+      "tech_stack": [
+        "Reddit",
+        "HTML5"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -573,7 +802,9 @@
       "tier": "community",
       "archetype": "community-discord",
       "creation_mode": "external-agents",
-      "tech_stack": ["Discord"],
+      "tech_stack": [
+        "Discord"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -586,10 +817,15 @@
       "tier": "community",
       "archetype": "community-discord",
       "creation_mode": "hybrid",
-      "tech_stack": ["Discord", "Rosebud AI"],
+      "tech_stack": [
+        "Discord",
+        "Rosebud AI"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["jam-cash-prizes"],
+      "monetization": [
+        "jam-cash-prizes"
+      ],
       "summary": "Official Rosebud community hosting weekly $1K game jams."
     },
     {
@@ -599,7 +835,10 @@
       "tier": "community",
       "archetype": "community-discord",
       "creation_mode": "in-house",
-      "tech_stack": ["Discord", "Astrocade"],
+      "tech_stack": [
+        "Discord",
+        "Astrocade"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -612,24 +851,14 @@
       "tier": "community",
       "archetype": "community-discord",
       "creation_mode": "hybrid",
-      "tech_stack": ["Discord", "Remix"],
+      "tech_stack": [
+        "Discord",
+        "Remix"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
       "summary": "Official Discord for Remix game makers."
-    },
-    {
-      "id": "discord-whimcade",
-      "name": "Whimcade Discord",
-      "url": "https://discord.gg/JY5bjTHkqE",
-      "tier": "community",
-      "archetype": "community-discord",
-      "creation_mode": "in-house",
-      "tech_stack": ["Discord", "Whimcade"],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": [],
-      "summary": "Official Discord for Whimcade builders and Build-Off jams."
     },
     {
       "id": "discord-summerengine",
@@ -638,7 +867,10 @@
       "tier": "community",
       "archetype": "community-discord",
       "creation_mode": "hybrid",
-      "tech_stack": ["Discord", "Summer Engine"],
+      "tech_stack": [
+        "Discord",
+        "Summer Engine"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -651,10 +883,15 @@
       "tier": "community",
       "archetype": "community-discord",
       "creation_mode": "hybrid",
-      "tech_stack": ["Discord", "Verse8"],
+      "tech_stack": [
+        "Discord",
+        "Verse8"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
-      "monetization": ["jam-cash-prizes"],
+      "monetization": [
+        "jam-cash-prizes"
+      ],
       "summary": "Official Discord for Verse8 creators and IP game contests."
     },
     {
@@ -664,37 +901,14 @@
       "tier": "community",
       "archetype": "community-discord",
       "creation_mode": "in-house",
-      "tech_stack": ["Discord", "CodeWisp"],
+      "tech_stack": [
+        "Discord",
+        "CodeWisp"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
       "summary": "Official Discord for CodeWisp game makers."
-    },
-    {
-      "id": "discord-playmix",
-      "name": "PlayMix Discord",
-      "url": "https://discord.com/invite/ENQxsaBJqd",
-      "tier": "community",
-      "archetype": "community-discord",
-      "creation_mode": "in-house",
-      "tech_stack": ["Discord", "PlayMix"],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": [],
-      "summary": "Official Discord for PlayMix creators."
-    },
-    {
-      "id": "discord-perchance-games",
-      "name": "Perchance AI Games Discord",
-      "url": "https://discord.gg/Ufss76PcD",
-      "tier": "community",
-      "archetype": "community-discord",
-      "creation_mode": "hybrid",
-      "tech_stack": ["Discord", "Perchance"],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": [],
-      "summary": "Community Discord to share free AI games built on Perchance."
     },
     {
       "id": "discord-cursor",
@@ -703,7 +917,10 @@
       "tier": "community",
       "archetype": "community-discord",
       "creation_mode": "external-agents",
-      "tech_stack": ["Discord", "Cursor"],
+      "tech_stack": [
+        "Discord",
+        "Cursor"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -716,24 +933,14 @@
       "tier": "community",
       "archetype": "community-discord",
       "creation_mode": "external-agents",
-      "tech_stack": ["Discord", "Claude"],
+      "tech_stack": [
+        "Discord",
+        "Claude"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
       "summary": "Official Anthropic developer community."
-    },
-    {
-      "id": "discord-claude-code",
-      "name": "Claude Code Community Discord",
-      "url": "https://discord.gg/claude-code",
-      "tier": "community",
-      "archetype": "community-discord",
-      "creation_mode": "external-agents",
-      "tech_stack": ["Discord", "Claude Code"],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": [],
-      "summary": "Active community server for Claude Code and AI builders."
     },
     {
       "id": "discord-vibecoding",
@@ -742,7 +949,9 @@
       "tier": "community",
       "archetype": "community-discord",
       "creation_mode": "hybrid",
-      "tech_stack": ["Discord"],
+      "tech_stack": [
+        "Discord"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -755,7 +964,9 @@
       "tier": "community",
       "archetype": "community-discord",
       "creation_mode": "hybrid",
-      "tech_stack": ["Discord"],
+      "tech_stack": [
+        "Discord"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -768,7 +979,9 @@
       "tier": "community",
       "archetype": "community-discord",
       "creation_mode": "external-agents",
-      "tech_stack": ["Discord"],
+      "tech_stack": [
+        "Discord"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -781,37 +994,13 @@
       "tier": "community",
       "archetype": "community-discord",
       "creation_mode": "external-agents",
-      "tech_stack": ["Discord"],
+      "tech_stack": [
+        "Discord"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
       "summary": "AI engineer and vibe coder chat community."
-    },
-    {
-      "id": "discord-lovable",
-      "name": "Lovable Discord",
-      "url": "https://discord.gg/lovable-dev",
-      "tier": "community",
-      "archetype": "community-discord",
-      "creation_mode": "in-house",
-      "tech_stack": ["Discord", "Lovable"],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": [],
-      "summary": "Official Lovable server for builders and hackathons."
-    },
-    {
-      "id": "discord-stackblitz",
-      "name": "StackBlitz / Bolt.new Discord",
-      "url": "https://discord.gg/stackblitz",
-      "tier": "community",
-      "archetype": "community-discord",
-      "creation_mode": "in-house",
-      "tech_stack": ["Discord", "Bolt.new"],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": [],
-      "summary": "Official Bolt.new community for builders and hackathons."
     },
     {
       "id": "discord-replit",
@@ -820,7 +1009,10 @@
       "tier": "community",
       "archetype": "community-discord",
       "creation_mode": "in-house",
-      "tech_stack": ["Discord", "Replit"],
+      "tech_stack": [
+        "Discord",
+        "Replit"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -833,7 +1025,9 @@
       "tier": "community",
       "archetype": "community-social",
       "creation_mode": "hybrid",
-      "tech_stack": ["X"],
+      "tech_stack": [
+        "X"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -846,7 +1040,10 @@
       "tier": "community",
       "archetype": "community-social",
       "creation_mode": "external-agents",
-      "tech_stack": ["X", "2D Multiplayer"],
+      "tech_stack": [
+        "X",
+        "2D Multiplayer"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -859,7 +1056,9 @@
       "tier": "community",
       "archetype": "community-social",
       "creation_mode": "hybrid",
-      "tech_stack": ["X"],
+      "tech_stack": [
+        "X"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -872,7 +1071,9 @@
       "tier": "community",
       "archetype": "community-social",
       "creation_mode": "hybrid",
-      "tech_stack": ["Facebook"],
+      "tech_stack": [
+        "Facebook"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -885,7 +1086,9 @@
       "tier": "community",
       "archetype": "community-social",
       "creation_mode": "hybrid",
-      "tech_stack": ["Facebook"],
+      "tech_stack": [
+        "Facebook"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -898,7 +1101,9 @@
       "tier": "community",
       "archetype": "community-social",
       "creation_mode": "hybrid",
-      "tech_stack": ["Skool"],
+      "tech_stack": [
+        "Skool"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -911,7 +1116,13 @@
       "tier": "community",
       "archetype": "community-github",
       "creation_mode": "external-agents",
-      "tech_stack": ["GitHub", "HTML5", "Three.js", "Phaser", "Godot"],
+      "tech_stack": [
+        "GitHub",
+        "HTML5",
+        "Three.js",
+        "Phaser",
+        "Godot"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -924,7 +1135,10 @@
       "tier": "community",
       "archetype": "community-github",
       "creation_mode": "external-agents",
-      "tech_stack": ["GitHub", "HTML5"],
+      "tech_stack": [
+        "GitHub",
+        "HTML5"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -937,7 +1151,11 @@
       "tier": "community",
       "archetype": "community-github",
       "creation_mode": "external-agents",
-      "tech_stack": ["GitHub", "HTML5", "Three.js"],
+      "tech_stack": [
+        "GitHub",
+        "HTML5",
+        "Three.js"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -950,7 +1168,9 @@
       "tier": "community",
       "archetype": "community-github",
       "creation_mode": "external-agents",
-      "tech_stack": ["GitHub"],
+      "tech_stack": [
+        "GitHub"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],
@@ -963,7 +1183,9 @@
       "tier": "community",
       "archetype": "community-github",
       "creation_mode": "external-agents",
-      "tech_stack": ["GitHub"],
+      "tech_stack": [
+        "GitHub"
+      ],
       "mcp_support": false,
       "mcp_endpoint": null,
       "monetization": [],

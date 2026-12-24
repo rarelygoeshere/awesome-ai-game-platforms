@@ -89,8 +89,6 @@ Online forums, chat servers, and groups for AI game builders and vibe coders.
 - **[r/ClaudeAI](https://www.reddit.com/r/ClaudeAI/)** — Claude and Claude Code discussions.
 - **[r/cursor](https://www.reddit.com/r/cursor/)** — Building projects with Cursor.
 - **[r/ChatGPTCoding](https://www.reddit.com/r/ChatGPTCoding/)** — AI coding tools and workflows.
-- **[r/boltnewbuilders](https://www.reddit.com/r/boltnewbuilders/)** — Projects and games made with Bolt.new.
-- **[r/lovable](https://www.reddit.com/r/lovable/)** — Apps and games made with Lovable.
 - **[r/replit](https://www.reddit.com/r/replit/)** — Apps and games made with Replit.
 - **[r/WebGames](https://www.reddit.com/r/WebGames/)** — Browser games, including AI-built ones.
 
@@ -102,24 +100,18 @@ Online forums, chat servers, and groups for AI game builders and vibe coders.
 - **[Rosebud AI Discord](https://discord.com/invite/rosebud-ai)** — Rosebud community with weekly $1K game jams.
 - **[Astrocade Discord](https://discord.gg/Astrocade)** — Astrocade creators and players.
 - **[Remix Discord](https://discord.gg/remix-gg)** — Remix game makers.
-- **[Whimcade Discord](https://discord.gg/JY5bjTHkqE)** — Whimcade builders and Build-Off jams.
 - **[Summer Engine Discord](https://discord.gg/summerengine)** — Summer Engine users and weekly jams.
 - **[Verse8 Discord](https://discord.gg/verse8-official)** — Verse8 creators and IP game contests.
 - **[CodeWisp Discord](https://discord.com/invite/q4s6bfCbYX)** — CodeWisp game makers.
-- **[PlayMix Discord](https://discord.com/invite/ENQxsaBJqd)** — PlayMix creators.
-- **[Perchance AI Games](https://discord.gg/Ufss76PcD)** — Share free AI games built on Perchance.
 
 ### Discord Servers (Vibe Coding & AI Tools)
 
 - **[Cursor Discord](https://discord.gg/cursor)** — Cursor AI coding community.
 - **[Claude Developers](https://discord.com/invite/anthropic)** — Anthropic developer community.
-- **[Claude Code Community](https://discord.gg/claude-code)** — Claude Code and AI builders.
 - **[r/vibecoding Discord](https://discord.com/invite/vibecoding)** — Community for `r/vibecoding` and VibeJam events.
 - **[r/VibeCodeDevs Discord](https://discord.gg/t7SD4ThKuE)** — Now Breadcrumbs; vibe-coded demos and agentic AI chat.
 - **[BridgeMind Discord](https://discord.gg/bridgemind)** — Share vibe-coded builds and agent tips.
 - **[Latent Space Discord](https://discord.gg/xJJMRaWCRt)** — AI engineer and vibe coder chat.
-- **[Lovable Discord](https://discord.gg/lovable-dev)** — Lovable builders and hackathons.
-- **[StackBlitz / Bolt.new Discord](https://discord.gg/stackblitz)** — Bolt.new builders and hackathons.
 - **[Replit Discord](https://discord.gg/replit)** — Replit builder community.
 
 ### X Communities, Facebook & Skool
@@ -133,8 +125,10 @@ Online forums, chat servers, and groups for AI game builders and vibe coders.
 
 ### Companion GitHub Lists
 
-- **[awesome-ai-built-games](https://github.com/lappemic/awesome-ai-built-games)** — Playable browser games built with AI agents.
-- **[awesome-ai-games](https://github.com/aviaryan/awesome-ai-games)** — Classic browser games remade with AI.
-- **[awesome-vibe-coding-websites](https://github.com/liyupi/awesome-vibe-coding-websites)** — Prompt templates and 3D game demos by 16 AI models.
+- **[awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2)** — 300+ live games, 3D worlds, and demos built with Claude Fable 5.2 (checked links + GIF previews).
+- **[awesome-vibe-coding-websites](https://github.com/liyupi/awesome-vibe-coding-websites)** — Prompt templates and 3D game demos by 17 AI models.
+- **[awesome-gpt-6-astra](https://github.com/MartinDelophy/awesome-gpt-6-astra)** — Curated GPT-6 Astra games with source code, demos, and prompts.
+- **[awesome-opus-5.5-video](https://github.com/zhuyansen/awesome-opus-5.5-video)** — Games, 3D scenes, and videos made with Claude Opus 5.5, with prompts and sources.
+- **[awesome-gpt-6.3-astra-games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games)** — 400+ playable AI browser games and 200+ prompts (mostly Chinese).
 - **[awesome-vibecoding (roboco-io)](https://github.com/roboco-io/awesome-vibecoding)** — General vibe coding tools and guides.
-- **[awesome-vibe-coding (tysoncung)](https://github.com/tysoncung/awesome-vibe-coding)** — AI coding assistants and tools (Cursor, Claude, Windsurf).
+- **[awesome-ai-built-games](https://github.com/lappemic/awesome-ai-built-games)** — Playable browser games built with AI agents.
