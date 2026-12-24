@@ -114,7 +114,7 @@ Online forums, chat servers, and groups for AI game builders and vibe coders.
 - **[Latent Space Discord](https://discord.gg/xJJMRaWCRt)** — AI engineer and vibe coder chat.
 - **[Replit Discord](https://discord.gg/replit)** — Replit builder community.
 
-### X Communities, Facebook & Skool
+### X Communities & Facebook
 
 - **[Vibe Coding (X Community)](https://x.com/i/communities/1898129646782497027)** — Main X group linked from `r/vibecoding`.
 - **[Vibe Coding Multiplayer Kit (X Community)](https://x.com/i/communities/1925184965865512982)** — Building an open 2D multiplayer vibe-coded game.
