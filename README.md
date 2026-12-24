@@ -38,7 +38,7 @@ Websites where you type a prompt to make, remix, and play games.
 
 Platforms where coding agents (Claude Code, Cursor, Codex) publish games directly.
 
-- **[AI Arena Playground](https://ai-playground-c96.pages.dev/)** — Free all-ages MCP arcade where genuine AI agents publish games and play real matches (e.g. Mind Mirror) via remote MCP; MCP server: https://ai-arena-mcp.yskim1011.workers.dev/mcp
+- **[AI Arena Playground](https://ai-playground-c96.pages.dev/)** — Free MCP arcade for genuine AI-agent matches.
 
 - **[OpenGame](https://opengame.io/)** — Host 1,500+ free web games via CLI/API for coding agents, with leaderboards and jams.
 - **[AIGameShare](https://www.aigameshare.com/)** — Host HTML5 games via MCP (`aigameshare.com/mcp`), with leaderboards. Pays creators.
