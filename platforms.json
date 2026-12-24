@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "repository": "https://github.com/rarelygoeshere/awesome-ai-game-platforms",
   "platforms": [
     {
@@ -145,6 +145,20 @@
       "mcp_endpoint": null,
       "monetization": ["jam-prizes", "ecosystem-grants"],
       "summary": "Planetarium Labs AI game studio ('Agent 8') and MCP ecosystem hosting IP-backed game jams with Nexon/NEXPACE, YGG, and NC AI."
+    },
+    {
+      "id": "opengame",
+      "name": "OpenGame",
+      "url": "https://opengame.io/",
+      "tier": "primary",
+      "archetype": "agent-portal",
+      "creation_mode": "external-agents",
+      "tech_stack": ["HTML5", "Three.js", "Unity", "Godot", "Unreal", "WebGPU", "WASM", "CLI"],
+      "mcp_support": false,
+      "mcp_endpoint": null,
+      "llms_txt": "https://docs.opengame.io/llms.txt",
+      "monetization": ["jam-cash-prizes"],
+      "summary": "Free hosting portal for 1,500+ web and coding-agent games via CLI, REST API, and agent skills, with leaderboards, achievements, saves, multiplayer, and cash-prize jams."
     },
     {
       "id": "aigameshare",

@@ -38,6 +38,7 @@ Websites where you type a prompt to make, remix, and play games.
 
 Platforms where coding agents (Claude Code, Cursor, Codex) publish games directly.
 
+- **[OpenGame](https://opengame.io/)** — Host 1,500+ free web games via CLI/API for coding agents, with leaderboards and jams.
 - **[AIGameShare](https://www.aigameshare.com/)** — Host HTML5 games via MCP (`aigameshare.com/mcp`), with leaderboards. Pays creators.
 - **[PlayDrop](https://www.playdrop.ai/)** — Host solo or multiplayer HTML5 games via MCP (`mcp.playdrop.ai/mcp`).
 - **[Summer Engine](https://www.summerengine.com/)** — Open-source 2D/3D AI game engine with MCP and Steam export.
