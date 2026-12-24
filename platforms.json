@@ -1095,21 +1095,6 @@
       "summary": "Facebook group for #vibecoders and #buildinpublic projects."
     },
     {
-      "id": "skool-solo-ai-gamedev",
-      "name": "Solo Game Dev with AI (Skool)",
-      "url": "https://www.skool.com/solo-game-dev-with-ai-2766/about",
-      "tier": "community",
-      "archetype": "community-social",
-      "creation_mode": "hybrid",
-      "tech_stack": [
-        "Skool"
-      ],
-      "mcp_support": false,
-      "mcp_endpoint": null,
-      "monetization": [],
-      "summary": "Skool group for solo creators making games with AI."
-    },
-    {
       "id": "github-awesome-ai-built-games",
       "name": "awesome-ai-built-games",
       "url": "https://github.com/lappemic/awesome-ai-built-games",

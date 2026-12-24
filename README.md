@@ -121,7 +121,6 @@ Online forums, chat servers, and groups for AI game builders and vibe coders.
 - **[AWS Global Vibe Hackathon (X Community)](https://x.com/i/communities/1970990073026953397)** — Global AI coding competitions.
 - **[Vibe Coding AI (Facebook Group)](https://www.facebook.com/groups/vibecodingai)** — Share vibe-coded games and apps.
 - **[VibeCoders AI (Facebook Group)](https://www.facebook.com/groups/vibecodersai)** — Share `#vibecoders` and `#buildinpublic` projects.
-- **[Solo Game Dev with AI (Skool)](https://www.skool.com/solo-game-dev-with-ai-2766/about)** — Solo creators making games with AI.
 
 ### Companion GitHub Lists
 
