@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-25",
   "rejected": [
     {
       "id": "astrocade-directory",
@@ -121,6 +121,16 @@
       "rejected_at": "2026-12-23",
       "reason": "General AI business/internal-tool app builder with no dedicated Games focus (re-add if it launches a games gallery or major jam).",
       "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/commit/89a3b6a"
+    },
+    {
+      "id": "ai-arena-playground",
+      "name": "AI Arena Playground",
+      "url": "https://ai-playground-c96.pages.dev/",
+      "match_scope": "domain",
+      "section": "Host Games (MCP & Portals)",
+      "rejected_at": "2026-12-25",
+      "reason": "Very early/basic (14 reskinned template mini-games, broken/overlapping UI on the AI games tab, mostly host-made); open to reconsider once it matures.",
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/pull/5"
     }
   ]
 }
