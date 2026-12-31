@@ -5,10 +5,10 @@ A simple list of platforms to **make, host, and find** AI-built games.
 - **Agents & scripts:** Read [`llms.txt`](llms.txt) or [`platforms.json`](platforms.json).
 - **Want to add a site?** Open an [issue](https://github.com/rarelygoeshere/awesome-ai-game-platforms/issues/new?template=submit-platform.yml) or a pull request.
 - **Rejected sites:** See [`REJECTED.md`](REJECTED.md) for removed sites, reasons, and how to re-submit if one improves.
+- **Looking for single games to play?** See [awesome-ai-games](https://github.com/rarelygoeshere/awesome-ai-games).
 
 ## Contents
 
-- [Companion GitHub Lists](#companion-gitHub-lists)
 - [Make Games (AI Studios)](#make-games-ai-studios)
 - [Host Games (MCP & Portals)](#host-games-mcp--portals)
 - [Find Games (Directories & Jams)](#find-games-directories--jams)
@@ -16,8 +16,6 @@ A simple list of platforms to **make, host, and find** AI-built games.
 - [Communities & Groups](#communities--groups)
 
 ---
-## Companion GitHub Lists
-- **[awesome-ai-games](https://github.com/rarelygoeshere/awesome-ai-games)** — Standalone AI-built browser games to play right now.
 
 ## Make Games (AI Studios)
 
