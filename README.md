@@ -70,6 +70,7 @@ Broad AI builders or indie stores that include a small AI game section.
 - **[Websim](https://websim.com/)** — Create and remix browser games, worlds, and multiplayer feeds.
 - **[Tripo 3D Gallery](https://www.tripo3d.ai/3d-ai-slop/gallery)** — 1,800+ AI 3D demos and games (180+ playable, prompts).
 - **[BuiltByVibe](https://builtbyvibe.dev/)** — AI app directory with a Games filter.
+- **[DSH Explore](https://dshapp.ai/gallery?channel=games)** — Play browser games in an interactive AI project gallery.
 - **[itch.io](https://itch.io/)** — Major indie game store hosting many AI-built browser games.
 - **[Replit](https://replit.com/)** — Cloud code editor with a 3D game starter.
 - **[v0](https://v0.app/)** — AI UI builder with game templates.

@@ -580,6 +580,25 @@
       "summary": "General directory of vibe-coded apps and DevTools featuring a dedicated Games category filter, AI-tool badges, and MCP server."
     },
     {
+      "id": "dsh-explore",
+      "name": "DSH Explore",
+      "url": "https://dshapp.ai/gallery?channel=games",
+      "tier": "secondary",
+      "archetype": "general-vibe-directory",
+      "creation_mode": "external-agents",
+      "tech_stack": [
+        "HTML5",
+        "Web",
+        "Games"
+      ],
+      "mcp_support": false,
+      "mcp_endpoint": null,
+      "monetization": [
+        "free-directory"
+      ],
+      "summary": "Beacon AI Labs' interactive AI gallery includes playable browser games."
+    },
+    {
       "id": "itch-io",
       "name": "itch.io",
       "url": "https://itch.io/",
