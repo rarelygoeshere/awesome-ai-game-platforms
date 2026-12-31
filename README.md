@@ -8,6 +8,7 @@ A simple list of platforms to **make, host, and find** AI-built games.
 
 ## Contents
 
+- [Companion GitHub Lists](#companion-gitHub-lists)
 - [Make Games (AI Studios)](#make-games-ai-studios)
 - [Host Games (MCP & Portals)](#host-games-mcp--portals)
 - [Find Games (Directories & Jams)](#find-games-directories--jams)
@@ -15,6 +16,8 @@ A simple list of platforms to **make, host, and find** AI-built games.
 - [Communities & Groups](#communities--groups)
 
 ---
+## Companion GitHub Lists
+- **[awesome-ai-games](https://github.com/rarelygoeshere/awesome-ai-games)** — Standalone AI-built browser games to play right now.
 
 ## Make Games (AI Studios)
 
