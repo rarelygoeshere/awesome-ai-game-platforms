@@ -46,7 +46,20 @@ jobs:
               readme = f.read()
 
           # Check links inside main platform & community sections (exclude Companion GitHub Lists & header)
-          sections = readme.split("### Companion GitHub Lists")[0]
+          filtered_lines = []
+          skip_level = None
+          for line in readme.splitlines():
+              heading = re.match(r"^(#{1,6})\s+(.*?)\s*$", line)
+              if heading:
+                  level = len(heading.group(1))
+                  if skip_level is not None and level <= skip_level:
+                      skip_level = None
+                  if heading.group(2) == "Companion GitHub Lists":
+                      skip_level = level
+                      continue
+              if skip_level is None:
+                  filtered_lines.append(line)
+          sections = "\n".join(filtered_lines)
           readme_urls = set()
           for match in re.finditer(r"^- \*\*\[[^\]]+\]\((https?://[^)]+)\)\*\*", sections, re.M):
               readme_urls.add(match.group(1).rstrip("/"))
