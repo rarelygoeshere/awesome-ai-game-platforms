@@ -54,6 +54,7 @@ Sites that list, rank, or host jams for AI-built browser games.
 - **[VibeGamer](https://vibegamer.io/)** — AI browser games hunted from X with live charts.
 - **[Zadely](https://zadely.com/)** — 130+ free AI browser games with tool credits.
 - **[Neon Gamewall](https://neongamewall.com/)** — 310+ handpicked browser games with editor reviews and checks.
+- **[SuperFuko](https://play.superfuko.com/)** — Browser game directory with gameplay search and AI collection.
 - **[Patch](https://patch.gg/)** — Play free browser games, or build and publish via MCP (`patch.gg/api/mcp`) with open assets.
 - **[VibeTopList](https://vibetoplist.com/)** — Monthly-voted toplist of AI-built indie games.
 - **[TSlop Games](https://games.tslop.org/)** — Free AI-built browser and desktop games by [Theo](https://www.youtube.com/@theo) (Slopqwop, Slopwater & more).
