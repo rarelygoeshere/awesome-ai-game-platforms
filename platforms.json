@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-24",
+  "last_updated": "2027-01-02",
   "repository": "https://github.com/rarelygoeshere/awesome-ai-game-platforms",
   "platforms": [
     {
@@ -397,6 +397,24 @@
         "free-editorial"
       ],
       "summary": "Curated front page of 310+ free browser games (indie, AI-made, and classic ports) with editor reviews, star ratings, gaming news, and regular link checks."
+    },
+    {
+      "id": "superfuko",
+      "name": "SuperFuko",
+      "url": "https://play.superfuko.com/",
+      "tier": "primary",
+      "archetype": "directory-jam-hub",
+      "creation_mode": "external-agents",
+      "tech_stack": [
+        "HTML5",
+        "Web"
+      ],
+      "mcp_support": false,
+      "mcp_endpoint": null,
+      "monetization": [
+        "free-directory"
+      ],
+      "summary": "Browser game directory searchable by gameplay clues or original X links, featuring an AI games collection with creator credits and development sources."
     },
     {
       "id": "patch",
