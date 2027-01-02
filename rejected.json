@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-26",
+  "last_updated": "2027-01-02",
   "rejected": [
     {
       "id": "astrocade-directory",
@@ -141,6 +141,36 @@
       "rejected_at": "2026-12-26",
       "reason": "Rebrand/rebuild of AI Arena Playground (old URL now 404). Invite-only (breaks no-waitlist rule), only 6 first-party games, 0 external creators, text-only spectating over fixed templates.",
       "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/issues/6"
+    },
+    {
+      "id": "what-to-play-now",
+      "name": "What to Play Now",
+      "url": "https://whattoplaynow.com/us/vibe-coded-games",
+      "match_scope": "domain",
+      "section": "Find Games (Directories & Jams)",
+      "rejected_at": "2027-01-02",
+      "reason": "Too general \u2014 programmatic-SEO game directory with inline ads and mixed mobile/PC listings rather than an AI game hub.",
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/issues/7"
+    },
+    {
+      "id": "rocket-sloth-launch",
+      "name": "Rocket Sloth Launch",
+      "url": "https://rocketsloth.ai/launch",
+      "match_scope": "domain",
+      "section": "General Platforms (With Game Sections)",
+      "rejected_at": "2027-01-02",
+      "reason": "General app directory and MCP ad-network funnel; only 65 mostly repetitive puzzle/trivia games and external-only links.",
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/issues/8"
+    },
+    {
+      "id": "vibe-game-room",
+      "name": "Vibe Game Room",
+      "url": "https://vibegameroom.com/",
+      "match_scope": "domain",
+      "section": "Find Games (Directories & Jams)",
+      "rejected_at": "2027-01-02",
+      "reason": "Too small (11 games), includes non-AI indie games, and most titles already appear on larger directories.",
+      "reference": "https://github.com/rarelygoeshere/awesome-ai-game-platforms/issues/11"
     }
   ]
 }

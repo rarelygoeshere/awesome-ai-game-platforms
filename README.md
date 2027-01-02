@@ -58,6 +58,7 @@ Sites that list, rank, or host jams for AI-built browser games.
 - **[Patch](https://patch.gg/)** — Play free browser games, or build and publish via MCP (`patch.gg/api/mcp`) with open assets.
 - **[VibeTopList](https://vibetoplist.com/)** — Monthly-voted toplist of AI-built indie games.
 - **[TSlop Games](https://games.tslop.org/)** — Free AI-built browser and desktop games by [Theo](https://www.youtube.com/@theo) (Slopqwop, Slopwater & more).
+- **[VibeGames](https://vibegames.top/)** — 175+ hand-tested AI browser games with tool tags and on-site play (EN/ZH).
 - **[Vibe1Up](https://vibe1up.com/)** — 1,200+ AI browser games with starter prompt recipes.
 - **[Cursor Vibe Jam](https://vibejam.com/)** — Annual AI game jam with 900+ games and $50K+ prizes.
 

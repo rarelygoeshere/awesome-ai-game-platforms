@@ -483,6 +483,25 @@
       "summary": "Retro-styled arcade collection of free AI-built browser and desktop games by Theo (t3.gg), featuring Slopqwop, Slopwater, Slopwater (Opus 5.6 Edition), Bellmore, and Bellmanor."
     },
     {
+      "id": "vibegames-top",
+      "name": "VibeGames",
+      "url": "https://vibegames.top/",
+      "tier": "primary",
+      "archetype": "directory-jam-hub",
+      "creation_mode": "external-agents",
+      "tech_stack": [
+        "HTML5",
+        "Three.js",
+        "WebGL"
+      ],
+      "mcp_support": false,
+      "mcp_endpoint": null,
+      "monetization": [
+        "free-directory"
+      ],
+      "summary": "Bilingual (EN/ZH) directory of 175+ hand-tested AI browser games with tool/engine credits, on-site iframe embeds from original creator URLs, and automated link checks."
+    },
+    {
       "id": "vibe1up",
       "name": "Vibe1Up",
       "url": "https://vibe1up.com/",
